@@ -10,7 +10,7 @@ This repository is the source for [rjlaughlin.com](https://rjlaughlin.com/), a s
 - **Portfolio** — analytics, automation, and full-stack case studies
 - **Contact** — Formspree inquiry form
 
-The public navigation is Home, Portfolio, and Contact.
+The public navigation is Home, Portfolio, and Contact. Unlisted pages live at `/consulting/` and `/design/`.
 
 ## Stack
 

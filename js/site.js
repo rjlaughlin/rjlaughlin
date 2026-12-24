@@ -1,4 +1,46 @@
 (function () {
+  function storageGet(key) {
+    try {
+      return sessionStorage.getItem(key);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function storageSet(key, value) {
+    try {
+      sessionStorage.setItem(key, value);
+    } catch (error) {
+      /* Privacy modes can block sessionStorage. */
+    }
+  }
+
+  function pathStartsWith(prefix) {
+    const path = window.location.pathname.replace(/\/index\.html$/, "/");
+    return path === prefix || path.indexOf(prefix) === 0;
+  }
+
+  if (pathStartsWith("/consulting")) storageSet("rjl_nav_consulting", "1");
+  if (pathStartsWith("/design")) storageSet("rjl_nav_design", "1");
+
+  function revealSessionLink(href, label, active) {
+    document.querySelectorAll(".nav-desktop, .nav-mobile").forEach(function (nav) {
+      if (nav.querySelector('a[href="' + href + '"]')) return;
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = label;
+      if (active) link.setAttribute("aria-current", "page");
+      nav.appendChild(link);
+    });
+  }
+
+  if (storageGet("rjl_nav_consulting") === "1") {
+    revealSessionLink("/consulting/", "Consulting", pathStartsWith("/consulting"));
+  }
+  if (storageGet("rjl_nav_design") === "1") {
+    revealSessionLink("/design/", "Design", pathStartsWith("/design"));
+  }
+
   const toggle = document.querySelector(".nav-toggle");
   const mobileNav = document.querySelector(".nav-mobile");
 
