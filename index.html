@@ -1,178 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Riley Laughlin | From Engineering to Analytics</title>
-  <link href="portfolio/style.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="portfolio/img/logo_2.png" type="image/png">
-  <link rel="manifest" href="site.webmanifest">
-
-  <meta property="og:title" content="Riley Laughlin | Data Analytics Portfolio" />
-  <meta property="og:description" content="Explore my work in data analytics, business intelligence, and design engineering." />
-  <meta property="og:image" content="https://rjlaughlin.com/portfolio/img/logo_3.png" />
-  <meta property="og:url" content="https://rjlaughlin.com/" />
-  <meta property="og:type" content="website" />
-
+  <title>Riley Laughlin | Analytics &amp; Automation</title>
+  <meta name="description" content="Riley Laughlin builds analytics, workflow automation, and connected business systems. Customer Analytics Analyst with a design engineering and configuration management background.">
+  <link rel="canonical" href="https://rjlaughlin.com/">
+  <link rel="icon" href="/portfolio/img/logo_2.png" type="image/png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <meta property="og:title" content="Riley Laughlin | Analytics &amp; Automation">
+  <meta property="og:description" content="Analytics, workflow automation, and connected business systems.">
+  <meta property="og:image" content="https://rjlaughlin.com/portfolio/img/logo_3.png">
+  <meta property="og:url" content="https://rjlaughlin.com/">
+  <meta property="og:type" content="website">
 </head>
-
 <body>
-  
-<!-- Banner -->
-<div class="banner" style="background-color: #121212; color: #fff; font-family: 'Segoe UI', sans-serif; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center;">
-  <div style="display: flex; align-items: center;">
-  <img src="portfolio/img/logo_1.png" style="height:2.34vw;min-height: 30px; margin-left:1px">
-  <div style="font-size: 20px; font-weight: bold;"><a href="/" class="nav-link">R. Laughlin</a></div>
-</div>
-  <div class="desktop-nav">
-    <a href="/" class="nav-link" style = "font-size: clamp(9px,0.83vw,16px)">HOME</a>
-    <a href="/about/" class="nav-link" style = "font-size: clamp(9px,0.83vw,16px)">ABOUT</a>
-    <a href="/portfolio/" class="nav-link" style = "font-size: clamp(9px,0.83vw,16px)">PORTFOLIO</a>
-    <a href="/contact/" class="nav-link" style = "font-size: clamp(9px,0.83vw,16px)">CONTACT</a>
-  </div>
-  <div class="hamburger">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-  <div class="mobile-nav">
-    <a href="/">HOME</a>
-    <a href="/about/">ABOUT</a>
-    <a href="/portfolio/">PORTFOLIO</a>
-    <a href="/contact/">CONTACT</a>
-  </div>
-</div>
-
-<script>
-  const hamburger = document.querySelector('.hamburger');
-  const mobileNav = document.querySelector('.mobile-nav');
-  
-  hamburger.addEventListener('click', function() {
-    this.classList.toggle('active');
-    mobileNav.classList.toggle('active');
-  });
-  
-  // Close menu when clicking outside
-  document.addEventListener('click', function(event) {
-    if (!event.target.closest('.hamburger') && !event.target.closest('.mobile-nav')) {
-      hamburger.classList.remove('active');
-      mobileNav.classList.remove('active');
-    }
-  });
-</script>
-
-<!-- Phoenix Skyline Banner -->
-<div class="skyline" style="position: relative; height: clamp(150px,15.625vw,300px); background: url('portfolio/img/skyline.jfif') no-repeat center center/cover; display: flex; align-items: center; justify-content: center;">
-  <!-- <h1 style="color: white; font-size: 36px; font-weight: bold; background: rgba(0, 0, 0, 0.5); padding: 10px 20px;">Welcome to My Portfolio</h1> -->
-</div>
-
-<!-- Introduction Section -->
-<div style="text-align: center;">
-  <h1 style="font-size: 40px; font-weight: bold; font-family: 'Segoe UI', sans-serif; margin-bottom: 0.26vw; text-transform: uppercase;">Riley Laughlin</h1>
-  <div style="font-size: 42px; font-family: 'Segoe UI', sans-serif;margin-top: 0; margin-bottom: 65px;">From Engineering to Analytics</div>
-
-<!-- Reset to One-Column Layout -->
-<div class="single-column">
-  <div class="home button-row">
-  <div class="button-container">
-    <img src="portfolio/img/person.png" alt="Portfolio Icon" class="button-icon">
-    <a href="/about/" class="main-link" id="portfolio-link">ABOUT ME</a>
-  </div>  
-
-  <div class="button-container">
-    <img src="portfolio/img/business-presentation.png" alt="Portfolio Icon" class="button-icon">
-    <a href="/portfolio/" class="main-link" id="portfolio-link">PORTFOLIO</a>
-  </div>
-
-
-  <div class="button-container">
-    <img src="portfolio/img/contact.png" alt="Portfolio Icon" class="button-icon">
-    <a href="/contact/" class="main-link" id="portfolio-link">CONTACT</a>
-  </div>
-  
-  </div>
-</div>
-
-<hr style="width: 75%; height: 3px; background-color: rgb(255 255 255 / 25%); border: none; margin: 75px auto">
-
-<!-- Two-Column Section -->
-<div class="two-column">
-  <!-- Left Column: Text -->
-  <div class="left-column">
-    <img src="portfolio/img/rileyexec1080x1920.jpeg" alt="Riley Laughlin" class="profile-image">
-</div>
-
-  <!-- Right Column: Image -->
-  <div class="right-column">
-    
-  <div class="column-box">
-    <p id="output-text">
-      Hi. My name is Riley Laughlin.<br><br>
-      For the past 10 years, I have been a mechanical design engineer.
-      After my latest job, I decided to switch paths and pursue a role in data analysis and business intelligence.<br><br>
-      This site contains my portfolio of data and design projects I have worked on throughout my career, including my previous roles, my MBA program, and my data analytics bootcamp.<br><br>
-      I am actively seeking a new opportunity as a Data Analyst or Business Intelligence Analyst. If you believe my skills and experience align with your needs, I’d love to connect!
-    </p>
-      </div>
-  </div>
-
-</div>
-
-<!-- <script>
-
-  function sendEmail() {
-    window.location.href = "mailto:riley.laughlin@cox.net?subject=Let's%20Connect!&body=Hi%20Riley,%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect.%0A%0AThanks,%0A[Your%20Name]";
-  }
-
-  document.addEventListener("DOMContentLoaded", function () {
-    const arrow = document.getElementById("arrow");
-    const portfolioLink = document.getElementById("portfolio-link");
-
-    // Check if the portfolio link was clicked before
-    if (localStorage.getItem("portfolioClicked")) {
-      arrow.style.display = "none";
-    }
-
-    portfolioLink.addEventListener("click", function () {
-      localStorage.setItem("portfolioClicked", "true");
-      arrow.style.display = "none"; // Hide arrow on click
-    });
-  });
-</script> -->
-  
-<footer class="footer-nav">
-  <div class="footer-container">
-      <nav class="footer-menu">
-          <ul class="nav-menu">
-              <li class="menu-item"><a href="/" class="menu-link">HOME</a></li>
-              <li class="menu-item"><a href="/about/" class="menu-link">ABOUT</a></li>
-              <li class="menu-item"><a href="/portfolio/" class="menu-link">PORTFOLIO</a></li>
-              <li class="menu-item"><a href="/contact/" class="menu-link">CONTACT</a></li>
-          </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <img src="/portfolio/img/logo_3.png" alt="Riley Laughlin logo">
+        <span class="brand-name">Riley Laughlin</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/contact/">Contact</a>
       </nav>
-      <div style="margin: 10px">
-        <a href="https://www.linkedin.com/in/rjlaughlin/" target="_blank" style="display: inline-block; margin: 0 10px;">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1200px-LinkedIn_icon.svg.png" alt="LinkedIn" style="width: clamp(30px,2.08vw,40px); height: clamp(30px,2.08vw,40px); filter: invert(100%) grayscale(100%) brightness(200%);">
+      <div class="header-actions">
+        <div class="icon-links">
+          <a class="icon-link" href="https://www.linkedin.com/in/rjlaughlin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a class="icon-link" href="https://github.com/rjlaughlin/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .3z"/></svg>
+          </a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/portfolio/">Portfolio</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Analytics · Automation · Systems</p>
+          <h1>Riley Laughlin</h1>
+          <p class="hero-role">Analytics &amp; Automation</p>
+          <p class="lede">I turn operational data into reporting people can use, then automate the workflows that keep those systems current.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="/portfolio/">View Portfolio</a>
+            <a class="btn btn-secondary" href="/contact/">Get in Touch</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="/portfolio/img/rileyexec1080x1920.webp" alt="Portrait of Riley Laughlin" width="200" height="320">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap bio-grid">
+        <div class="prose">
+          <h2>Background</h2>
+          <p>I am a Customer Analytics Analyst at the Phoenix Suns (May 2025 – Dec 2026). The work centers on Tableau dashboards, SQL modeling, workflow automation, and Python/API integrations that keep customer and business reporting reliable.</p>
+          <p>That analytics practice sits on nearly nine years in design engineering and configuration management. I spent those years shipping products, controlling part data, and connecting engineering records to the systems operations teams actually use.</p>
+          <p>Salesforce, Dynamics 365, Arena PLM, and Fishbowl show up as supporting business systems — the CRM, PLM, and ERP layer underneath the reporting and automation work.</p>
+        </div>
+        <div>
+          <h2>Credentials &amp; skills</h2>
+          <div class="skill-strip" aria-label="Credentials and skills">
+            <span>BSME (ASU)</span>
+            <span>MBA (W. P. Carey)</span>
+            <span>PMP</span>
+            <span>Salesforce Certified Platform Administrator</span>
+            <span>SQL</span>
+            <span>Tableau</span>
+            <span>Python</span>
+            <span>Workflow Automation</span>
+            <span>APIs</span>
+            <span>Systems (CRM/PLM/ERP)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Featured work</h2>
+          <p>A flagship full-stack product, current analytics and automation work, and a production data-entry system from engineering operations.</p>
+        </div>
+        <div class="card-grid three">
+          <article class="card">
+            <div class="card-media" style="background:#eef3f8; display:grid; place-items:center; padding:1.2rem;">
+              <div class="ff-visual" style="width:100%;">
+                <p class="ff-visual-note">Visual slot — swap in live screenshots later</p>
+                <strong>FF Commissioner Assistant</strong>
+                <div class="stack-row">
+                  <span class="chip">Next.js 15</span>
+                  <span class="chip">Supabase</span>
+                  <span class="chip">AI recaps</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">AI &amp; Full-Stack</p>
+              <h3>FF Commissioner Assistant</h3>
+              <p>Full-stack AI and data web app for fantasy football commissioners, with ESPN/Sleeper league data and a fact-checked recap pipeline.</p>
+              <a class="card-link" href="/portfolio/#ff-commissioner">Read the case study</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media" style="background:linear-gradient(160deg,#1e3a5f,#152a46); color:#fff; display:grid; place-items:center; padding:1.4rem; text-align:center;">
+              <div>
+                <p class="card-kicker" style="color:#f3d2b5;">Phoenix Suns</p>
+                <h3 style="color:#fff; margin:0;">Customer Analytics &amp; Automation</h3>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">BI &amp; Analytics</p>
+              <h3>Phoenix Suns</h3>
+              <p>Sanitized highlights from Tableau executive dashboards, SQL modeling, automated workflows, and the Dynamics 365 to Salesforce migration.</p>
+              <a class="card-link" href="/portfolio/#suns">Read the case study</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media">
+              <img class="contain" src="/portfolio/img/GS_FB_Logos.webp" alt="Google Sheets and Fishbowl logos">
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Automation &amp; Systems</p>
+              <h3>ECN–Fishbowl Automation</h3>
+              <p>VBA and SQL workflow that turned engineering change data into Fishbowl part-number imports and cleaner release audits.</p>
+              <a class="card-link" href="/portfolio/#ecn">Read the case study</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="icon-links">
+        <a class="icon-link" href="https://www.linkedin.com/in/rjlaughlin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
         </a>
-        <a href="https://github.com/rjlaughlin/" target="_blank" style="display: inline-block; margin: 0 10px;">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/GitHub_Invertocat_Logo.svg/450px-GitHub_Invertocat_Logo.svg.png" alt="GitHub" style="width: clamp(30px,2.08vw,40px); height: clamp(30px,2.08vw,40px); filter: invert(100%) grayscale(100%) brightness(200%);">
+        <a class="icon-link" href="https://github.com/rjlaughlin/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .3z"/></svg>
         </a>
       </div>
-      <div class="footer-copyright">
-          Copyright © 2025 <span class="footer-site-title">Riley Laughlin</span>
-      </div>
-  </div>
-</footer>
-
-
-  <script src="https://d3js.org/d3.v7.min.js"></script>
-  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
-  <script src="portfolio/js/app.js"></script>
-
+      <p class="copyright">© 2026 Riley Laughlin</p>
+    </div>
+  </footer>
+  <script src="/js/site.js"></script>
 </body>
-
 </html>
