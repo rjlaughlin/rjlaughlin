@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /design/
+Disallow: /consulting/
+
+Sitemap: https://rjlaughlin.com/sitemap.xml

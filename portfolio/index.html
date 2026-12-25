@@ -1,1549 +1,371 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<!-- The structure of this website is adapted from [Yan Holtz's personal website](https://www.yan-holtz.com/). 
-I have modified the content and styling to reflect my own work and portfolio.-->
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Riley Laughlin | My Portfolio</title>
-  <link href="style.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
-  <!-- Bootstrap CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
-  <link rel="icon" href="img/logo_2.png" type="image/png">
+  <title>Portfolio | Riley Laughlin</title>
+  <meta name="description" content="Analytics, automation, and systems case studies by Riley Laughlin.">
+  <link rel="canonical" href="https://rjlaughlin.com/portfolio/">
+  <link rel="icon" href="/portfolio/img/logo_2.png" type="image/png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
 </head>
-
 <body>
-  
-<!-- Banner -->
-<div class="banner" style="background-color: #121212; color: #fff; font-family: 'Segoe UI', sans-serif; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center;">
-  <div style="display: flex; align-items: center;">
-    <img src="img/logo_1.png" style="height:2.34vw; min-height: 30px; margin-left:1px">
-  <div style="font-size: 20px; font-weight: bold;"><a href="/" class="nav-link">R. Laughlin</a></div>
-</div>
-  <div class="desktop-nav">
-    <a href="/" class="nav-link" style = "font-size: clamp(9px,0.83vw,16px)">HOME</a>
-    <a href="/about/" class="nav-link" style = "font-size: clamp(9px,0.83vw,16px)">ABOUT</a>
-    <a href="/portfolio/" class="nav-link" style = "font-size: clamp(9px,0.83vw,16px)">PORTFOLIO</a>
-    <a href="/contact/" class="nav-link" style = "font-size: clamp(9px,0.83vw,16px)">CONTACT</a>
-  </div>
-  <div class="hamburger">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-  <div class="mobile-nav">
-    <a href="/">HOME</a>
-    <a href="/about/">ABOUT</a>
-    <a href="/portfolio/">PORTFOLIO</a>
-    <a href="/contact/">CONTACT</a>
-  </div>
-</div>
-
-<script>
-  const hamburger = document.querySelector('.hamburger');
-  const mobileNav = document.querySelector('.mobile-nav');
-  
-  hamburger.addEventListener('click', function() {
-    this.classList.toggle('active');
-    mobileNav.classList.toggle('active');
-  });
-  
-  // Close menu when clicking outside
-  document.addEventListener('click', function(event) {
-    if (!event.target.closest('.hamburger') && !event.target.closest('.mobile-nav')) {
-      hamburger.classList.remove('active');
-      mobileNav.classList.remove('active');
-    }
-  });
-</script>
-
-<!-- Phoenix Skyline Banner -->
-<div class="skyline" style="position: relative; height: clamp(150px,15.625vw,300px); background: url('img/skyline.jfif') no-repeat center center/cover; display: flex; align-items: center; justify-content: center;">
-</div>
-  
-  <section style ="background-color: black;" id="portfolio">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12 text-center">
-          <h1 style="text-align: center; color: white; font-size: 40px; font-weight: bold; background: rgba(0, 0, 0, 0.5); padding: 10px 20px; margin: 35px 0 10px 0;">My Portfolio</h1>
-          <h3 class="section-subheading text-muted" style = "color: white !important; margin: 0 0 35px 0; font-size: 30px;">Here are some of my projects:</h3>
-          <div id="portfolio-button-container">
-            <button class="btn btn-secondary active" data-portfolio-section="all">All</button>
-            <button class="btn btn-secondary" data-portfolio-section="data">Data</button>
-            <button class="btn btn-secondary" data-portfolio-section="dashboard">Dashboard</button>
-            <button class="btn btn-secondary" data-portfolio-section="product">Product Design</button>
-            <button class="btn btn-secondary" data-portfolio-section="improvement">Process Improvement</button>
-            <button class="btn btn-secondary" data-portfolio-section="viz">Visualization</button>
-          </div>
-        </div>
-      </div>
-      <br>
-      
-      <div id="portfolio-items" class="row">
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column data viz dashboard">
-          <a class="portfolio-link" data-toggle="modal" href="#MRS"  style = "background-color: #000000">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Movie Recommendation System</strong></p>
-                <hr class = "hover-line">
-                <p class="explanation_portfolio">Created a movie recommendation system using machine learning techniques and models.<br></p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/mrs.png" style = "object-fit: contain;" alt="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <img src="/portfolio/img/logo_3.png" alt="Riley Laughlin logo">
+        <span class="brand-name">Riley Laughlin</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/portfolio/" aria-current="page">Portfolio</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="icon-links">
+          <a class="icon-link" href="https://www.linkedin.com/in/rjlaughlin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a class="icon-link" href="https://github.com/rjlaughlin/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .3z"/></svg>
           </a>
         </div>
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column data viz dashboard">
-          <a class="portfolio-link" data-toggle="modal" href="#bitcoin"  style = "background-color: #000000">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Bitcoin</strong></p>
-                <hr class = "hover-line">
-                <p class="explanation_portfolio">Assessing Bitcoin's historical price movement and volatility<br></p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/filled_bitcoin.gif" style = "object-fit: contain;" alt="">
-          </a>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column viz product">
-          <a class="portfolio-link" data-toggle="modal" href="#TA5" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>TA5 OPRTR</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Ruggedized tablet case for military operators. Designed for
-                  <i>Juggernaut.Case</i></p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/Picture1.png" style = "object-fit: contain;" alt="">
-          </a>
-        </div>
-
-
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column data viz product">
-          <a class="portfolio-link" data-toggle="modal" href="#JG_Cases" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Juggernaut.Case Projects</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Showcasing the products I designed and launched at Juggernaut</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/JG_Cases.png" style = "object-fit: contain;" alt="">
-          </a>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column improvement">
-          <a class="portfolio-link" data-toggle="modal" href="#ECN" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>ECN-Fishbowl Part Number Import</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Automation project enhancing data entry efficiency and error reduction.
-                <br><br></p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/GS_FB_Logos.png" style = "object-fit: contain; transform: scale(0.975);" alt="">
-          </a>
-        </div>
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column data viz improvement">
-          <a class="portfolio-link" data-toggle="modal" href="#hubbellQMS" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Quality Management System</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Analyzed and optimized quality management processes to enhance compliance and efficiency.
-                  <br></p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/RTB_Graph.jpg" style = "object-fit: contain;" alt="">
-          </a>
-        </div>
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column data viz dashboard">
-          <a class="portfolio-link" data-toggle="modal" href="#bike" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Citi Bike Analysis</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Ride data analysis uncovering usage patterns and peak times</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/citibike_4.png" alt="">
-          </a>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column viz">
-          <a class="portfolio-link" data-toggle="modal" href="#earthquakes">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Earthquake Data Visualization</strong></p>
-                <hr>
-                <p class="explanation_portfolio">An interactive visualization that maps earthquake occurrences worldwide.</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/earthquakes.png"  alt="data to viz logo">
-          </a>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column data viz">
-          <a class="portfolio-link" data-toggle="modal" href="#storms" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Natural Disasters Data Analysis</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Analysis on the frequency and financial impact of natural disasters</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/hurricane.png" alt="">
-          </a>
-        </div>
-
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column data viz">
-          <a class="portfolio-link" data-toggle="modal" href="#concussions" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p><strong>The Comprehensive Analysis of Concussions</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Thesis on the impact of concussions in professional football.</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="https://meridianstar.com/wp-content/uploads/sites/12/2024/12/cdeea2f3d57e37985970021a529f0b0f.jpg?w=1024" alt="">
-          </a>
-        </div>
-
-
-        <!-- <div class="col-md-3 col-sm-6 portfolio-item show column data viz dashboard">
-          <a class="portfolio-link" data-toggle="modal" href="#bellyButton" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio">Belly Button Biodiversity Dashboard</p>
-                <hr>
-                <p class="explanation_portfolio">Interactive dashboard cataloging microbial species found in human navels.</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/bubble.png" alt="" align="middle">
-          </a>
-        </div> -->
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column product">
-          <a class="portfolio-link" data-toggle="modal" href="#Other_Design_Projects" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Other Design Projects</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Showcases other mechanical design projects from my career.</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/designs.png" style = "object-fit: contain;" alt="">
-          </a>
-        </div>
-
-        <!-- <div class="col-md-3 col-sm-6 portfolio-item show column improvement">
-          <a class="portfolio-link" data-toggle="modal" href="#macros" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio">Juggernaut Macros</p>
-                <hr>
-                <p class="explanation_portfolio">Automating key engineering processes</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/JG_Macros.png" style = "object-fit: contain; transform: scale(0.70);" alt="">
-          </a>
-        </div> -->
-
-        <div class="col-md-3 col-sm-6 portfolio-item show column improvement">
-          <a class="portfolio-link" data-toggle="modal" href="#bootcamp" style="background-color: white;">
-            <div class="portfolio-hover">
-              <div class="portfolio-hover-content">
-                <p class="explanation_portfolio"><strong>Bootcamp</strong></p>
-                <hr>
-                <p class="explanation_portfolio">Projects from my bootcamp</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/bootcamp-logo.png" style = "object-fit: contain; transform: scale(0.95);" alt="">
-          </a>
-        </div>
-
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span></span>
+        </button>
       </div>
     </div>
-  </section>
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile">
+      <a href="/">Home</a>
+      <a href="/portfolio/" aria-current="page">Portfolio</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </header>
 
-  <footer class="footer-nav">
-    <div class="footer-container">
-        <nav class="footer-menu">
-            <ul class="nav-menu">
-                <li class="menu-item"><a href="/" class="menu-link">HOME</a></li>
-                <li class="menu-item"><a href="/about/" class="menu-link">ABOUT</a></li>
-                <li class="menu-item"><a href="/portfolio/" class="menu-link">PORTFOLIO</a></li>
-                <li class="menu-item"><a href="/contact/" class="menu-link">CONTACT</a></li>
-            </ul>
-        </nav>
-        <div style="margin: 10px">
-          <a href="https://www.linkedin.com/in/rjlaughlin/" target="_blank" style="display: inline-block; margin: 0 10px;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1200px-LinkedIn_icon.svg.png" alt="LinkedIn" style="width: clamp(30px,2.08vw,40px); height: clamp(30px,2.08vw,40px); filter: invert(100%) grayscale(100%) brightness(200%);">
-          </a>
-          <a href="https://github.com/rjlaughlin/" target="_blank" style="display: inline-block; margin: 0 10px;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/GitHub_Invertocat_Logo.svg/450px-GitHub_Invertocat_Logo.svg.png" alt="GitHub" style="width: clamp(30px,2.08vw,40px); height: clamp(30px,2.08vw,40px); filter: invert(100%) grayscale(100%) brightness(200%);">
-          </a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>Analytics &amp; Automation</h1>
+        <p class="lede">Selected work in reporting, workflow automation, and applied analysis.</p>
+        <div class="filter-row" role="toolbar" aria-label="Filter projects">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; Full-Stack</button>
+          <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation &amp; Systems</button>
+          <button class="filter-btn" type="button" data-filter="bi" aria-pressed="false">BI &amp; Analytics</button>
         </div>
-        <div class="footer-copyright">
-            Copyright © 2025 <span class="footer-site-title">Riley Laughlin</span>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1.2rem;">
+      <div class="wrap">
+        <article class="case-row" id="suns">
+          <p class="case-meta">Phoenix Suns · 2025–26 · Tableau, SQL, Python</p>
+          <h2>Customer Analytics &amp; Automation</h2>
+          <p>From 2025 to 2026 I built Tableau executive dashboards, modeled reporting data in SQL, automated workflows, and supported the Dynamics 365 to Salesforce migration. Proprietary dashboards stay off this page.</p>
+          <p><button class="btn btn-secondary" type="button" data-dialog="dialog-suns">Open case notes</button></p>
+        </article>
+
+        <div class="work-grid" id="project-grid" style="margin-top:1.8rem;">
+          <button class="work-tile flagship" type="button" id="ff-commissioner" data-categories="ai" data-dialog="dialog-ff">
+            <span class="work-visual">
+              <img src="/portfolio/img/ff_flagship.webp" alt="FF Commish product overview">
+            </span>
+            <span class="work-copy">
+              <strong>FF Commish</strong>
+              <span class="work-meta">Next.js · TypeScript · Supabase / Postgres</span>
+              <span class="work-desc">Live ESPN/Sleeper league and player stats plus a searchable Commissioner Library of member relationships and league lore, with recaps as a set-once, auto-updating PNG URL that works around ESPN blocking custom HTML, and automated dues, scheduling, and reminders.</span>
+            </span>
+          </button>
+
+          <button class="work-tile" type="button" id="mrs" data-categories="ai" data-dialog="dialog-mrs">
+            <span class="work-visual">
+              <img src="/portfolio/img/movies_poster.webp" alt="Movie recommendation system interface">
+            </span>
+            <span class="work-copy">
+              <strong>Movie Recommendation System</strong>
+              <span class="work-meta">Flask · Spark · TMDB</span>
+              <span class="work-desc">Collaborative and content-based recommendations from five seed titles.</span>
+            </span>
+          </button>
+
+          <button class="work-tile" type="button" id="qms" data-categories="automation bi" data-dialog="dialog-qms">
+            <span class="work-visual">
+              <img class="fit-contain" src="/portfolio/img/QMS_2.webp" alt="Hubbell RTB quality metrics chart">
+            </span>
+            <span class="work-copy">
+              <strong>Hubbell Quality Management System (8D)</strong>
+              <span class="work-meta">Hubbell · 2019–21 · VBA, 8D</span>
+              <span class="work-desc">31 issues resolved, 82% complete, 62-day average time to close.</span>
+            </span>
+          </button>
+
+          <button class="work-tile" type="button" id="ecn" data-categories="automation" data-dialog="dialog-ecn">
+            <span class="work-visual">
+              <img src="/portfolio/img/Picture5_tile.webp" alt="ECN import sheet generator userform">
+            </span>
+            <span class="work-copy">
+              <strong>Juggernaut Macros &amp; ECN Automation</strong>
+              <span class="work-meta">Juggernaut.Case · 2022–24 · VBA, SQL, Creo, Fishbowl</span>
+              <span class="work-desc">Automated Creo file handling, release audits, and Fishbowl ECN imports.</span>
+            </span>
+          </button>
+
+          <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-nfl">
+            <span class="work-visual">
+              <img src="/portfolio/img/NFL_2.webp" alt="NFL concussions by year chart">
+            </span>
+            <span class="work-copy">
+              <strong>NFL Concussion Research</strong>
+              <span class="work-meta">ASU KEEP · thesis · player safety</span>
+              <span class="work-desc">Concussion trends, rule changes, and longer-term injury effects in the NFL.</span>
+            </span>
+          </button>
+
+          <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-bitcoin">
+            <span class="work-visual">
+              <img src="/portfolio/img/bitcoin_volatility.webp" alt="Bitcoin and ETF percentage change chart">
+            </span>
+            <span class="work-copy">
+              <strong>Bitcoin Analysis</strong>
+              <span class="work-meta">Python · Plotly · market data</span>
+              <span class="work-desc">Price history, volatility, and ETF comparison from public market sources.</span>
+            </span>
+          </button>
         </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="case-dialog" id="dialog-ff" aria-labelledby="ff-title">
+    <div class="dialog-head">
+      <div>
+        <p class="case-meta">Next.js · TypeScript · Supabase / Postgres</p>
+        <h2 id="ff-title">FF Commish</h2>
+      </div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="dialog-body">
+      <p>FF Commish is a full-stack app for fantasy football commissioners. It combines live ESPN and Sleeper league and player stats with a searchable Commissioner Library of real member relationships and league lore.</p>
+      <ul>
+        <li>Weekly recaps render as a set-once, auto-updating PNG URL, which works around ESPN blocking custom HTML.</li>
+        <li>Admin automation handles dues, scheduling, and reminders.</li>
+        <li>Next.js and TypeScript front end, with Clerk sign-in and Supabase/Postgres for league records.</li>
+        <li>Inngest jobs fetch the week’s league results and generate recaps on a Tuesday schedule after Monday Night Football.</li>
+      </ul>
+      <p class="stack-line">Next.js · TypeScript · Supabase / Postgres · Inngest · Clerk</p>
+      <p><a class="btn btn-secondary" href="https://ff-rjlaughlin.vercel.app" target="_blank" rel="noopener noreferrer">Open the live app</a></p>
+    </div>
+  </dialog>
+
+  <dialog class="case-dialog" id="dialog-suns" aria-labelledby="suns-title">
+    <div class="dialog-head">
+      <div>
+        <p class="case-meta">Phoenix Suns · May 2025 – Dec 2026</p>
+        <h2 id="suns-title">Customer Analytics &amp; Automation</h2>
+      </div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="dialog-body">
+      <p>Sanitized notes from customer analytics work. Internal figures and proprietary dashboards stay off this page.</p>
+      <ul>
+        <li>Built Tableau executive dashboards for customer and business stakeholders.</li>
+        <li>Modeled reporting datasets in SQL so recurring views stayed consistent.</li>
+        <li>Automated recurring workflows that previously depended on manual refreshes.</li>
+        <li>Supported the Dynamics 365 to Salesforce migration with data mapping and reporting continuity.</li>
+        <li>Used Python and APIs where a dashboard alone could not keep systems in sync.</li>
+      </ul>
+      <p class="stack-line">Tableau · SQL · Python · APIs · Salesforce · Dynamics 365</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-dialog" id="dialog-ecn" aria-labelledby="ecn-title">
+    <div class="dialog-head">
+      <div>
+        <p class="case-meta">Juggernaut.Case · VBA, SQL, Creo, Fishbowl</p>
+        <h2 id="ecn-title">Juggernaut Macros &amp; ECN Automation</h2>
+      </div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="dialog-body">
+      <p>I built a VBA workbook that handled Creo file prep, release-directory cleanup, and Fishbowl imports for Juggernaut engineering changes. The macros cut 3–4 hours from a typical project and replaced repeated manual file and data entry.</p>
+      <dl class="macro-list">
+        <div>
+          <dt>Copy Files</dt>
+          <dd>Copies the latest revision of each Creo <code>.prt</code>, <code>.asm</code>, <code>.drw</code>, and <code>.frm</code> file into a new Sandbox folder, so engineers start from the current files.</dd>
+        </div>
+        <div>
+          <dt>Change Creo Version</dt>
+          <dd>Renames one Creo file to a chosen version index, which corrects the Creo file number without a manual rename.</dd>
+        </div>
+        <div>
+          <dt>Change Creo Version — Folder</dt>
+          <dd>Resets every file in a Sandbox folder to version <code>.1</code>, preparing that set for the next edit cycle.</dd>
+        </div>
+        <div>
+          <dt>Collect Files</dt>
+          <dd>Walks a folder and its subfolders and lists every PDF path in a workbook, giving a complete drawing inventory.</dd>
+        </div>
+        <div>
+          <dt>Fishbowl Link Solo</dt>
+          <dd>Converts an <code>O:\</code> drawing path into the <code>file://</code> link Fishbowl expects, so the inventory record points at the released drawing.</dd>
+        </div>
+        <div>
+          <dt>Audit Release Directory</dt>
+          <dd>Finds superseded drawings, STP files, artwork, and work instructions in Release and moves the older revisions to Archive, leaving the current revision in place.</dd>
+        </div>
+        <div>
+          <dt>ECN Import Generator</dt>
+          <dd>Reads the ECN log, checks existing Fishbowl part numbers over SQL, and writes an import-ready file. It also moves selected PDFs, STPs, artwork, user drawings, work instructions, and quality documents into Release.</dd>
+        </div>
+      </dl>
+      <div class="media-grid two">
+        <figure>
+          <img src="/portfolio/img/Picture5.webp" alt="ECN import sheet generator userform">
+          <figcaption class="caption">Userform for selecting an ECN and release actions.</figcaption>
+        </figure>
+        <figure>
+          <img src="/portfolio/img/Picture6.webp" alt="SQL query used against Fishbowl">
+          <figcaption class="caption">SQL used to check existing Fishbowl part numbers.</figcaption>
+        </figure>
+      </div>
+      <p><a class="btn btn-secondary" href="https://github.com/rjlaughlin/JG-Improve" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+    </div>
+  </dialog>
+
+  <dialog class="case-dialog" id="dialog-qms" aria-labelledby="qms-title">
+    <div class="dialog-head">
+      <div>
+        <p class="case-meta">Hubbell · VBA · 8D</p>
+        <h2 id="qms-title">Hubbell Quality Management System (8D)</h2>
+      </div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="dialog-body">
+      <p>A VBA quality tracker built around the 8D problem-solving method. The workbook logged issues, generated forms, and summarized open versus closed work.</p>
+      <div class="metric-row">
+        <div class="metric"><strong>31</strong><span>Issues resolved</span></div>
+        <div class="metric"><strong>82%</strong><span>Complete</span></div>
+        <div class="metric"><strong>62 days</strong><span>Avg. time to close</span></div>
+      </div>
+      <div class="media-grid two">
+        <figure>
+          <img src="/portfolio/img/QMS_1.webp" alt="Quality log initial view">
+          <figcaption class="caption">Quality log</figcaption>
+        </figure>
+        <figure>
+          <img src="/portfolio/img/QMS_2.webp" alt="Open versus closed issues chart">
+          <figcaption class="caption">Open vs. closed issues</figcaption>
+        </figure>
+        <figure>
+          <img src="/portfolio/img/QMS_3.webp" alt="8D form">
+          <figcaption class="caption">8D form</figcaption>
+        </figure>
+        <figure>
+          <img src="/portfolio/img/RTB_Graph.webp" alt="Return to build graph">
+          <figcaption class="caption">Return-to-build trend</figcaption>
+        </figure>
+      </div>
+      <div class="video-frame">
+        <video controls muted loop playsinline poster="/portfolio/img/qms_4_poster.webp">
+          <source src="/portfolio/img/qms_4.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="caption">Walkthrough of the quality tracker.</p>
+      <p><a class="btn btn-secondary" href="https://github.com/rjlaughlin/Quality-Management" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+    </div>
+  </dialog>
+
+  <dialog class="case-dialog" id="dialog-nfl" aria-labelledby="nfl-title">
+    <div class="dialog-head">
+      <div>
+        <p class="case-meta">ASU KEEP · thesis</p>
+        <h2 id="nfl-title">NFL Concussion Research</h2>
+      </div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="dialog-body">
+      <p>Research paper on concussion impact in the NFL, rule changes aimed at player safety, and the longer-term consequences of traumatic brain injury.</p>
+      <div class="media-grid two">
+        <img src="/portfolio/img/NFL_1.webp" alt="Early NFL concussion chart">
+        <img src="/portfolio/img/NFL_2.webp" alt="Updated NFL concussion chart">
+        <img src="/portfolio/img/NFL_3.webp" alt="Brain cell deterioration figure">
+        <img src="/portfolio/img/NFL_4.webp" alt="Football helmet history figure">
+      </div>
+      <p><a class="btn btn-secondary" href="https://keep.lib.asu.edu/items/136446" target="_blank" rel="noopener noreferrer">Read the paper</a></p>
+    </div>
+  </dialog>
+
+  <dialog class="case-dialog" id="dialog-mrs" aria-labelledby="mrs-title">
+    <div class="dialog-head">
+      <div>
+        <p class="case-meta">Flask · Spark · TMDB</p>
+        <h2 id="mrs-title">Movie Recommendation System</h2>
+      </div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="dialog-body">
+      <p>Team project that built collaborative-filtering and content-based recommenders. I handled large-scale TMDB extraction, Spark filtering, and a Flask API that returned recommendations from five seed titles.</p>
+      <img src="/portfolio/img/tmdb.webp" alt="TMDB catalog source">
+      <div class="video-frame" style="margin-top:1rem;">
+        <video controls muted loop playsinline poster="/portfolio/img/movies_poster.webp">
+          <source src="/portfolio/img/movies.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="caption">Recommendation flow in the demo app.</p>
+      <p><a class="btn btn-secondary" href="https://github.com/AndrewJ79/Movie_Recommendation_System" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+    </div>
+  </dialog>
+
+  <dialog class="case-dialog" id="dialog-bitcoin" aria-labelledby="btc-title">
+    <div class="dialog-head">
+      <div>
+        <p class="case-meta">Python · Plotly · market data</p>
+        <h2 id="btc-title">Bitcoin Analysis</h2>
+      </div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="dialog-body">
+      <p>Team analysis of Bitcoin price history, volatility, and search interest using CoinMarketCap, ETF data, Python, and interactive charts.</p>
+      <div class="media-grid two">
+        <div class="video-frame">
+          <video controls muted loop playsinline poster="/portfolio/img/filled_bitcoin_poster.webp">
+            <source src="/portfolio/img/filled_bitcoin.mp4" type="video/mp4">
+          </video>
+        </div>
+        <img src="/portfolio/img/bitcoin_dashboard.webp" alt="Bitcoin dashboard">
+      </div>
+      <img src="/portfolio/img/bitcoin_volatility.webp" alt="Bitcoin and ETF price-change chart">
+      <p class="caption">Bitcoin and Bitcoin ETF price changes.</p>
+      <div class="cta-row">
+        <a class="btn btn-secondary" href="https://cmagor1819.github.io/team-7-project3/" target="_blank" rel="noopener noreferrer">Dashboard</a>
+        <a class="btn btn-secondary" href="https://github.com/Cmagor1819/team-7-project3" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="icon-links">
+        <a class="icon-link" href="https://www.linkedin.com/in/rjlaughlin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a class="icon-link" href="https://github.com/rjlaughlin/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .3z"/></svg>
+        </a>
+      </div>
+      <p class="copyright">© 2026 Riley Laughlin</p>
     </div>
   </footer>
-
-<!---------------------------- MODAL SECTION --------------------------------------------->
-
-<!------------------------- Movie Recommendation System ---------------------------------------1--->
-<center>
-  <div class="portfolio-modal modal fade" id="MRS" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class="header-container">
-                  <img class="logo" src="img/Arizona_State_University_Logo.png">
-                  <div class="key-skills">
-                    <strong>Key Skills: Spark | Flask | Machine Learning </strong>
-                  </div>
-                </div>
-                <hr class="modal-line">
-                <h4 class="modal-header" style="text-align: center">Movie Recommendation System</h4>
-                <div class="modal-text">
-                  <p class="modal-text" style="max-width: 100%;">For this bootcamp project, my team developed Movie Recommendation Systems using both Collaborative Filtering and Content-Based Filtering techniques. Collaborative Filtering uses user-movie rating data to suggest movies based on similar user preferences, while Content-Based Filtering recommends movies based on genres, overviews, titles, etc.</p>
-                  <img src="img/tmdb.png" style="margin:5px !important;width: 100%;">
-                  <p class="modal-text" style="margin-top:1.04vw; margin-bottom:0.78125vw;"><strong>Key technologies used in the project include:</strong></p>
-                  <ul style="margin-top:0; margin-bottom:0.78125vw; list-style-position: inside;">
-                    <li>Python, Pandas, NumPy for data manipulation and transformation.</li>
-                    <li>Flask for developing a web interface.</li>
-                    <li>TFIDVectorizer and cosine similarity for Content-Based Filtering.</li>
-                    <li>Clustering techniques to improve recommendations.</li>
-                  </ul>
-                  <p style="margin-top:0; margin-bottom:0.78125vw;"><strong>The project featured a large-scale data transformation step where I:</strong></p>
-                  <ul style="margin-top:0; margin-bottom:0.78125vw; list-style-position: inside;">
-                    <li>Downloaded over 1 million movie IDs from the TMDB website in a JSON format.</li>
-                    <li>Used Spark DataFrame and SQL queries to filter movies with a popularity rating greater than 5, reducing the dataset to about 7,600 movies.</li>
-                    <li>Developed a Flask API that allows users to select 5 movies and receive personalized recommendations based on those selections.</li>
-                  </ul>
-                  <img src="img/movies.gif" style="width: 100%;">
-                <div style="text-align: center; margin-top: 0.52vw;">
-                  <p class="modal-text textbox">Movie recommendation system demo in action</p>
-                </div>
-                <hr style="margin:1px" width="80%">
-                <span class="modal-text">The source code of the project is available on <a href="https://github.com/AndrewJ79/Movie_Recommendation_System">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/AndrewJ79/Movie_Recommendation_System">GitHub</a>
-                </div>
-                <span class ="modal-text"> To run the Movie Recommendation System, download the necessary files from the GitHub repository. Ensure that all required dependencies are installed by following the instructions provided in the repository's README file. Once the setup is complete, run app2.py to launch the system. You can then interact with the system by selecting 5 movies, and the model will provide recommendations based on the selections.</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-
-
-
-<!------------------------- BITCOIN ANALYSIS ---------------------------------------1--->
-<center>
-  <div class="portfolio-modal modal fade" id="bitcoin" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="img/Arizona_State_University_Logo.png">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Extract, Transform, Load (ETL) | Python | JavaScript & HTML</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header" style = "text-align: center">Bitcoin - An Analysis of the First Cryptocurrency</h4>
-                <div class = "modal-text">
-                <p class = "modal-text" style="max-width: 100%;">In my data analytics bootcamp, I was part of a project that analyzed Bitcoin's historical price movements to provide insights into market trends and volatility. Through visualizations, it aims to help readers understand Bitcoin's price behavior over time.</p>
-                <p class = "modal-text" style = "margin-top:0; margin-bottom:0.78125vw;">To achieve this, we used several technologies, including:</p>
-                <ul style = "margin-top:0; margin-bottom:0.78125vw; list-style-position: inside;">
-                  <li>Python, Jupyter Notebook, and Pandas for data acquisition and manipulation.</li>
-                  <li>JavaScript, HTML, CSS, and D3 for interactive visualizations.</li>
-                  <li>Plotly and Matplotlib for advanced charting techniques.</li>
-                  <li style = "margin-top:0; margin-bottom:0.78125vw;">Splinter and PIL for web scraping and image processing.</li>
-                </ul>
-                <p style = "margin-top:0; margin-bottom:0.78125vw;">Data sources include CoinMarketCap for historical Bitcoin prices and Fidelity for ETF data.</p>
-                <p style = "margin-top:0; margin-bottom:0.78125vw;">The dashboard features several key visualizations:</p>
-                <ul style = "text-align: center; margin-top:0; margin-bottom:0.78125vw; list-style-position: inside;">
-                  <li><strong>Bitcoin Price Over Time:</strong> Tracks Bitcoin’s price with adjustable time units (days, months, or years).</li>
-                  <li><strong>Dollar Change vs. Percentage Change Heatmap:</strong> Displays Bitcoin’s volatility based on different timeframes.</li>
-                  <li style = "margin-top:0; margin-bottom:0.78125vw;"><strong>Google Trends Bitcoin Search Interest:</strong> Visualizes Bitcoin-related search activity across U.S. states.</li>
-                </ul>
-                <p style = "margin-top:0; margin-bottom:1.04vw;";>The first two charts are controlled by two sets of buttons, allowing over 14 visualization combinations based on selections.</p>
-              </div>
-              <div style="display: flex; justify-content: space-between; gap: 0.52vw;">
-                <div style="position: relative; width: 37.5%;">
-                  <img src="img/filled_bitcoin.gif" style="background-color:black; width: 100%; max-width: 300px;">
-                  <p class="modal-text textbox">I generated a GIF using Python that fills the Bitcoin logo.</p>
-                </div>
-                <img src="img/bitcoin_dashboard.png" style="width: 62.5%; max-width: 500px;">
-              </div>
-                <div style="text-align: center; margin-top: 0.52vw;">
-                  <img src="img/bitcoin_volatility.png" width="100%">
-                </div>
-                <p class = "modal-text textbox" width="100%">Chart plotting Bitcoin and Bitcoin ETF price changes</p>
-                <hr style = "margin:1px" width = "80%">
-                <span class = "modal-text" style = >The source code of the project is available on <a href="https://github.com/Cmagor1819/team-7-project3">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://cmagor1819.github.io/team-7-project3/">Dashboard</a>
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/Cmagor1819/team-7-project3">GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-</div></center>
-
-<!-- ----------------------- TA5 ---------------------------------------- 2 -->
-<center>
-  <div class="portfolio-modal modal fade" id="TA5" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="https://rjlaughlin.com/portfolio/img/juggernaut-case-logo.jpg">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Project Requirements | Project Management | Stakeholder Collaboration</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">OPRTR TA5 - Rugged Case Development</h4>
-                <div class = "modal-text">
-                <p style="max-width: 100%; margin-bottom:0.78125vw; text-align: center;">I led the design, build, and launch of the OPRTR case for the Samsung Galaxy Tab Active 5. This case is designed for operators requiring an adaptable mounting solution in various environments, including vehicle dashboards, chest molle mounts, and kneeboard mounts.</p>
-                <p style="margin-top:0; margin-bottom:0.78125vw; text-align: center;">Key highlights of the project include:</p>
-                <ul style="margin-top:0; margin-bottom:0.78125vw; text-align: center; list-style-position: inside;">
-                  <li>Understanding and defining product requirements based on end-user needs.</li>
-                  <li>Managing the project lifecycle from concept to launch, ensuring timely delivery.</li>
-                  <li>Collaborating with stakeholders, including manufacturers, to refine design specifications.</li>
-                  <li>Ensuring the case met durability and usability standards for field operations.</li>
-                </ul>
-                </div>
-                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.04vw; align-items: center;">
-                  <img src="https://rjlaughlin.com/portfolio/img/Picture1.png" width="100%">
-                  
-                  <!-- Wrap bar chart and text in a container -->
-                  <div style="display: flex; flex-direction: column; align-items: center;">
-                    <img src="https://rjlaughlin.com/portfolio/img/bar.png" width="100%" style = "margin-bottom: 0px;">
-                    <p class = "modal-text textbox" style="background-color:gray;padding:5px;color:white;margin-top: 2px; text-align: center; width: 100%;">This chart shows the financial performance of my projects at Juggernaut.Case. The TA5 OPRTR was the highest-earning SKU among my project SKUs during my tenure, showcasing its market impact.</p>
-                  </div>
-                
-                  <img src="https://rjlaughlin.com/portfolio/img/percent_contribution.png" width="100%">
-                  <img src="https://rjlaughlin.com/portfolio/img/JG.OPRTR.TA5_2.png" width="100%">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-</div></center>
-
-
-<!------------------------- JG Cases -----------------------------------3------->
-<center>
-  <div class="portfolio-modal modal fade" id="JG_Cases" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="https://rjlaughlin.com/portfolio/img/juggernaut-case-logo.jpg" width="200px" style="align-self: center; margin-top:10px; margin-bottom:10px;">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Project Requirements | Project Management | Stakeholder Collaboration</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">Juggernaut.Case Projects</h4>
-                <div class = "modal-text">
-                <p style= "color: #231f20; text-align: left; max-width: 1000px; margin: auto;">
-                  Juggernaut.Case designed ruggedized cases, mounts, and cables for military operators. During my time at Juggernaut, I was in charge of the design and launch of 10+ SKUs. Many of the skills I developed in design engineering translate to data analysis and business intelligence, including proficiency in various technological tools, strong project management capabilities, and effective collaboration within cross-functional teams.
-                </p>
-                </div>
-
-                <div style="display: flex; justify-content: center; align-items: center; gap: 2.08vw; margin-top: 0px;">
-                  <div style="display: flex; gap: 1.041vw;">
-                    <div style="width: clamp(60px,10.41vw,200px); height: clamp(60px,10.41vw,200px); background-color: #231f20; color: white; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: clamp(20px,2.08vw,40px); font-weight: bold;">
-                      <span>10+</span>
-                      <div style="font-size: clamp(8px,1.25vw,24px); margin-top: 5px;">SKUs</div>
-                    </div>
-                    <div style="width: clamp(60px,10.41vw,200px); height: clamp(60px,10.41vw,200px); background-color: #231f20; color: white; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: clamp(20px,2.08vw,40px); font-weight: bold;">
-                      <span>$2M</span>
-                      <div style="font-size: clamp(8px,1.25vw,24px); margin-top: 5px;">Revenue</div>
-                    </div>
-                    <div style="width: clamp(60px,10.41vw,200px); height: clamp(60px,10.41vw,200px); background-color: #231f20; color: white; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: clamp(20px,2.08vw,40px); font-weight: bold;">
-                      <span>7</span>
-                      <div style="font-size: clamp(8px,1.25vw,24px); margin-top: 5px;">Programs</div>
-                    </div>
-                  </div>
-                  <img src="https://rjlaughlin.com/portfolio/img/pie2.png" width="35%" height="35%%" style="border-radius: 10px;">
-                </div>
-            
-                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: center; margin-top: 2.08vw;">
-                  <img src="https://rjlaughlin.com/portfolio/img/ENDVR_i14_Pro_Hero_SG.png" width="100%">
-                  <img src="https://rjlaughlin.com/portfolio/img/JG.ADVNTR.GLXY.S23_1-BLK.png" width="100%">
-                  <img src="https://rjlaughlin.com/portfolio/img/JG.ADVNTR.GLXY.S23U_1-FDE.png" width="100%">
-                  <img src="https://rjlaughlin.com/portfolio/img/S20-OPRTR.png" width="100%">
-                  <img src="https://rjlaughlin.com/portfolio/img/JG.OPRTR.S22U.png" width="100%">
-                  <img src="https://rjlaughlin.com/portfolio/img/JG.ADVNTR.GLXY.S24_1-FDE.jpg" width="100%">
-                </div>
-                
-                <hr style = "margin-top:1px;margin-bottom:20px" width = "100%">
-                  <div class = "key-skills" style="display: block !important; margin-left: auto !important;text-align: right !important;">
-                    <strong>Key Skills: Process Automation | VBA | Data Management</strong>
-                  </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">Juggernaut Macros</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 1000px; margin: auto;">
-                  In addition to my design projects, I also worked on various automation macros during my time at Juggernaut. This macro-based spreadsheet automates key processes in managing Creo Parametric files and inventory data imports, improving efficiency and accuracy. Below is a list of included macros and their functions.
-                </p>
-              </div>
-                <h5 class = "modal-header subheader" style="margin-top:clamp(5px,1.04vw,20px)">Included Macros</h5>
-                <div class = "modal-text">
-                <ul style="text-align: left; max-width: 1000px; margin: auto; list-style-position: inside;">
-                  <li><strong>Copy Files:</strong> Copies the latest version of Creo Parametric files and stores them in a designated folder.</li>
-                  <li><strong>Change Creo Version:</strong> Updates the index number of a Creo Parametric file to a user-specified version.</li>
-                  <li><strong>Audit Release Directory:</strong> Moves files from the Release directory to the Archive directory based on file name and type.</li>
-                </ul>
-              </div>
-                  <img src="https://rjlaughlin.com/portfolio/img/macros_excel.png" width="100%">
-                <p class = "modal-text textbox">Screenshot of the macro-based spreadsheet</p>
-                <hr style = "margin:1px" width = "80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class = "modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/JG-Improve">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/JG-Improve">GitHub</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div></center>
-
-<!------------------------- ECN-Fishbowl Part Number Import --------------------------------------4---->
-
-<center>
-  <div class="portfolio-modal modal fade" id="ECN" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="https://rjlaughlin.com/portfolio/img/juggernaut-case-logo.jpg">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Process Improvement | SQL Querying | Visual Basic for Applications</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">ECN-Fishbowl Part Number Import</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin: auto;">
-                  Upon joining Juggernaut, I identified an opportunity to enhance Juggernaut’s approach to product data and lifecycle management. Processes were often dependent on Google Sheets, leading to inefficiencies. As part of our ECN process, data was entered in multiple locations manually. To streamline this workflow, I developed a VBA-based script that extracted data from an ECN spreadsheet and converted it into an importable CSV file for Fishbowl Inventory Management. This significantly reduced data entry time and improved process efficiency.
-                </p>
-                <p style="color: #231f20; text-align: center; max-width: 800px; margin: 10px;">
-                  The automated process provided several key benefits:
-                </p>
-                <ul style="color: #231f20; text-align: center; max-width: 800px; margin: 0 auto; display: block; list-style-position: inside;">
-                  <li>Automated data entry into Fishbowl, reducing manual input errors.</li>
-                  <li>Automated file transfer to the designated Release directory, ensuring consistency.</li>
-                  <li>Expedited ECN auditing by fellow engineers, improving review and approval efficiency.</li>
-                </ul>
-              </div>
-                
-                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(5px,1.04vw,20px); align-items: center; margin-top: clamp(10px,2.08vw,40px);">
-                  <div style="display: flex; flex-direction: column; align-items: center;">
-                    <img src="https://rjlaughlin.com/portfolio/img/Picture5.png" width="100%" style = "margin-bottom: 0px;">
-                    <p class = "modal-text textbox" style= "width: 100%;">Custom userform to select a specific ECN.
-                    </p>
-                  </div>
-                  <div style="display: flex; flex-direction: column; align-items: center;">
-                    <img src="https://rjlaughlin.com/portfolio/img/Picture6.png" width="100%" style = "margin-bottom: 0px;">
-                    <p class = "modal-text textbox" style="width: 90%;">SQL code to query the Fishbowl management 
-                      system on existing part numbers.</p>
-                  </div>
-                </div>
-                <hr style = "margin:1px" width = "80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;"></div>
-                <span class = "modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/JG-Improve">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/JG-Improve">GitHub</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-
-<!------------------------- Hubbell Quality Management System --------------------------------------5---->
-<center>
-  <div class="portfolio-modal modal fade" id="hubbellQMS" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="https://rjlaughlin.com/portfolio/img/hubbell-logo.png" style = "max-height: 30px !important; width: auto">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Summary Statistics | System Development | Process Automation</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">Hubbell Quality Management System</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin: auto;">
-                  The Quality Tracking Spreadsheet utilizes the 8D (Eight Disciplines) Methodology for structured problem-solving and quality improvement. This system tracks, analyzes, and resolves issues to enhance product quality and prevent recurrence.
-                </p>
-              </div>
-
-                <div style="display: flex; justify-content: center; align-items: center; gap: 2.08vw; margin-top: 5px;">
-                  <div style="display: flex; gap: 1.04vw;">
-                    <div style="width: clamp(80px,10.41vw,200px); height: clamp(80px,10.41vw,200px); background-color: #231f20; color: white; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: clamp(24px,2.08vw,40px); font-weight: bold;">
-                      <span>31</span>
-                      <div style="font-size: clamp(8px,1.25vw,24px); margin-top: 5px;">Issues Resolved</div>
-                    </div>
-                    <div style="width: clamp(80px,10.41vw,200px); height: clamp(80px,10.41vw,200px); background-color: #231f20; color: white; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: clamp(24px,2.08vw,40px); font-weight: bold;">
-                      <span>82%</span>
-                      <div style="font-size: clamp(11px,1.25vw,24px); margin-top: 5px;">Complete</div>
-                    </div>
-                    <div style="width: clamp(80px,10.41vw,200px); height: clamp(80px,10.41vw,200px); background-color: #231f20; color: white; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: clamp(24px,2.08vw,40px); font-weight: bold;">
-                      <span>62</span>
-                      <div style="font-size: clamp(11px,1.25vw,24px); margin-top: 5px;">Days Avg</div>
-                    </div>
-                  </div>
-                </div>
-                
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; margin-top: 10px;">
-                  <!-- Left Side (Two Stacked Images) -->
-                  <div style="display: flex; flex-direction: column; gap: 0px;">
-                      <div style="text-align: center;">
-                          <img src="https://rjlaughlin.com/portfolio/img/QMS_1.png" style="width: 100%; border: 1px solid black; margin:0px;padding:0px">
-                              <p class = "modal-text textbox">Initial view of the quality log</p>
-                      </div>
-              
-                      <div style="text-align: center;">
-                          <img src="https://rjlaughlin.com/portfolio/img/QMS_2.jpg" style="width: 100%; border: 1px solid black;margin:0px;padding:0px">
-                          <p class = "modal-text textbox">Chart detailing open vs. closed issues</p>
-                       </div>
-                  </div>
-              
-                  <!-- Right Side (One Large Image) -->
-                  <div style="text-align: center;">
-                      <img src="https://rjlaughlin.com/portfolio/img/QMS_3.png" style="width: 100%; height: 100%; object-fit: cover; border: 1px solid black;margin:0px;padding:0px">
-                          <p class = "modal-text textbox">Final 8D Form</p>
-                   </div>
-              </div>
-                
-                <div style="text-align: center; margin-top: 20px;">
-
-                  <!-- <video autoplay loop muted playsinline width="100%">
-                    <source src="img/QMS_4.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                  </video> -->
-                  <img src="https://rjlaughlin.com/portfolio/img/qms_4.gif" width="100%" >
-                </div>
-                <hr style = "margin:1px" width = "80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class = "modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/Quality-Management">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/Quality-Management">GitHub</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-<!------------------------- Citi Bike Analysis --------------------------------------6---->
-<center>
-  <div class="portfolio-modal modal fade" id="bike" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="img/Arizona_State_University_Logo.png">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Data Visualization | Tableau | Geospatial Analysis</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">Citi Bike Ride Analysis</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin: auto;">
-                  This bootcamp project analyzes New York's Citi Bike program data over a three-month period (Nov 2024 - Jan 2025), uncovering key insights into ride distribution, peak usage, and station popularity. Interactive visualizations were created in Tableau to highlight rider behavior and trends.
-                </p>
-              </div>
-                <div style="text-align: center; margin-top: 10px;">
-                  <img src="img/citibike_1.png" width="100%">
-                </div>
-                <div style="text-align: center; margin-top: 5px;">
-                  <img src="img/citibike_2.png" width="100%">
-                </div>
-                <div style="text-align: center; margin-top: 5px;">
-                  <img src="img/citibike_3.png" width="100%">
-                </div>
-                <p class = "modal-text textbox">Screenshot of Citi Bike analysis story</p>
-                <hr>
-                <h5 class = "modal-header subheader" style = "margin-top:10px;text-decoration: underline;">Key Findings</h5>
-                <div class = "modal-text">
-                <ul style="text-align: left; max-width: 800px; margin-top: 5px; margin: auto; list-style-position: inside;">
-                  <li><strong>Ride Distribution:</strong> Most trips began and ended in Manhattan, with end locations more dispersed, indicating diverse rider destinations.</li>
-                  <li><strong>Peak Hours:</strong> 5 PM saw the highest ride volume, followed by 6 PM and 4 PM, suggesting post-work commute trends.</li>
-                  <li><strong>High-Ridership Days:</strong> November 1st and December 17th recorded the most rides.</li>
-                  <li><strong>Popular Stations:</strong> Central Park was a top round-trip destination, while W 21st St & 6th Ave had the highest ride completions.</li>
-                </ul>
-              </div>
-              <hr style = "margin:1px" width = "80%">
-              <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class = "modal-text" style = "margin-top: 5px;">The source data is publicly available on the <a href="https://www.citibikenyc.com/system-data">Citi Bike Data Portal</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://public.tableau.com/app/profile/riley.laughlin/viz/CitiBikeAnalysis-RL/Story1">Tableau Story</a>
-                </div>
-              </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-
-<!------------------------- Earthquakes --------------------------------------7---->
-<center>
-  <div class="portfolio-modal modal fade" id="earthquakes" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="img/Arizona_State_University_Logo.png">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Geospatial Data Visualization | JavaScript & Leaflet.js | API Data Retrieval</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">Earthquake Data Visualization</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin: auto;">
-                  This bootcamp project was developed to provide an interactive visualization of earthquake data collected by the United States Geological Survey (USGS). Using Leaflet.js, earthquake events are mapped based on real-time data, with visual indicators such as marker size and color representing earthquake magnitude and depth.
-                </p>
-              </div>
-                <div style="text-align: center; margin-top: 20px;">
-                  <img src="img/earthquake_map.png" width="100%" style = "margin:0px;padding:0px">
-                </div>
-                <p class = "modal-text textbox">Screenshot of the interactive earthquake map</p>
-                <hr style = "margin:1px" width = "80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class = "modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/leaflet-challenge">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://rjlaughlin.github.io/leaflet-challenge/">Live Visualization</a>
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/leaflet-challenge">GitHub</a>
-                </div>
-              </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-
-<!------------------------- Natural Disasters --------------------------------------8---->
-<center>
-  <div class="portfolio-modal modal fade" id="storms" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="img/Arizona_State_University_Logo.png">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Python | Data Visualization | Geospatial Analysis</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">Natural Disasters Data Analysis</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin: auto;">
-                  This bootcamp project analyzes natural disasters datasets, providing insights into the locations, frequency, and costs of such events. The analysis explores whether the frequency of natural disasters has increased over time using data visualization techniques.
-                </p>
-                <section id="key-questions" style = "margin-bottom: clamp(5px,0.53vw,20px);">
-                  <h5 class = "modal-header subheader" style="margin-top:clamp(5px,1.04vw,10px);">Key Questions</h5>
-                  <div class = "modal-text">
-                  <ul style = "text-align: center;margin:0px; list-style-position: inside;">
-                      <li>Do natural disasters increase over time?</li>
-                      <li>Is there a relationship between disaster duration and economic impact?</li>
-                      <li>Which areas are most affected by natural disasters?</li>
-                      <li>What are the financial and human impacts of major disasters?</li>
-                  </ul>
-                </div>
-                </section>
-                </div>
-              <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0px; align-items: center;">
-                <img src="img/storms.png" width="100%" style = "margin-bottom: 0px;">
-                <img src="img/storms2.png" width="100%" style = "margin-bottom: 0px;">
-                <img src="img/storms3.png" width="100%" style = "margin-bottom: 0px;">
-                <img src="img/storms4.png" width="100%" style = "margin-bottom: 0px;">
-              </div>
-
-              
-              <section id="key-findings">
-                <h5 class = "modal-header subheader" style="margin-top:0px">Key Findings</h5>
-                    <div class = "modal-text">
-                    <p style = "margin:0px"><strong>Rising Disaster Counts</strong>: The frequency of natural disasters, especially floods and storms, has increased over time.</p>
-                    <p style = "margin:0px"><strong>High-Impact Regions</strong>: Brady, Texas, experienced the highest frequency of disasters from 1960–2018.</p>
-                    <p style = "margin:0px"><strong>Cost vs. Duration</strong>: There is no significant correlation between disaster duration and economic impact.</p>
-                    <p style = "margin:0px"><strong>Major Events</strong>: Hurricane Katrina incurred the highest economic cost ($200 billion), while Hurricane Maria had the highest death toll (2,981).</p>
-                    </div>
-              </section>
-              <hr style = "margin:1px" width = "80%">
-              <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-              <span class = "modal-text" style = "margin-top: 5px;">The source code of the project is available on <a href="https://github.com/andrewplane/project_one">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/andrewplane/project_one">GitHub</a>
-                </div>
-              </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-<!------------------------- NFL Concussions --------------------------------------9---->
-<center>
-  <div class="portfolio-modal modal fade" id="concussions" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="img/Arizona_State_University_Logo.png">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Research | Statistical Analysis | Data Visualization & Presentation</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">The Comprehensive Analysis of Concussions</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin: auto;">
-                  This research paper analyzes the impact of concussions in the NFL, the evolution of rules aimed at player safety, and the broader societal consequences of traumatic brain injuries. Despite advancements in equipment and rule changes, concussions remain a prevalent issue in professional football.
-                </p>
-                </div>
-                <section id="key-questions" style = "margin-bottom: clamp(5px,1.04vw,20px);">
-                  <h5 class = "modal-header subheader" style="margin-top:clamp(5px,1.04vw,20px)">Key Questions</h5>
-                  <div class = "modal-text">
-                  <ul style = "text-align: center;margin:0px; list-style-position: inside;">
-                    <li>How do concussions affect NFL players in the short and long term?</li>
-                    <li>What rule changes have been implemented to mitigate head injuries?</li>
-                    <li>How effective are modern helmets in reducing concussion risks?</li>
-                    <li>What are the societal and psychological consequences of repeated head trauma?</li>
-                  </ul>
-                </div>
-              </section>
-              </div>
-              <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0px; align-items: center; margin-top:clamp(10px, 2.083vw,40px);">
-
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                  <img src="img/NFL_1.png" style="width: 100%;">
-                  <div class = "modal-text textbox" style="width: 90%; padding: 0px;">
-                      <p style = "margin-bottom: 0px; padding-bottom: 0px;">Data for the number of concussions in the NFL was limited when I wrote this thesis.</p>
-                  </div>
-                </div>
-          
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                  <img src="img/NFL_2.png" style="width: 100%;">
-                  <div class = "modal-text textbox" style="width: 90%; padding: 0px;">
-                      <p style = "margin-bottom: 0px; padding-bottom: 0px;">Updated chart to reflect latest concussion data.</p>
-                  </div>
-                </div>
-
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center; margin-top: 10px">
-                  <img src="img/NFL_3.png" style="width: 100%;">
-                  <div class = "modal-text textbox" style="width: 90%; padding: 0px;">
-                    <p style = "margin-bottom: 0px; padding-bottom: 0px;">Deterioration of brain cells due to concussions</p>
-                  </div>
-                </div>
-
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;margin-top: 10px">
-                  <img src="img/NFL_4.png" style="width: 100%;">
-                  <div class = "modal-text textbox" style="width: 90%;">
-                    <p style = "margin-bottom: 0px; padding-bottom: 0px;">History of football helmets, including the Guardian Cap. The NFL first mandated the use of Guardian Caps during the early portion of training camp in 2022. The NFL began allowing Guardian Caps in games during the 2024 season. The Guardian Cap is a soft-shell pad that attaches to the outside of a football helmet to reduce the impact of blows to the head.</p>
-                  </div>
-                  </div>
-              </div>
-              <section id="key-findings">
-                <h5 class = "modal-header subheader" style="margin-top:clamp(10px,2.083vw,40px)">Key Findings</h5>
-                    <div class = "modal-text" style = "margin:0px; white-space:nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150%;font-size: smaller; display: block; justify-content: center; align-items: center;">
-                      <p style = "margin:0px;"><strong>High Impact Speeds</strong>: Concussed players experience head impacts at an average of 20.8 mph, with head acceleration forces reaching 98 g’s.</p>
-                      <p style = "margin:0px;"><strong>Frequent Head Collisions</strong>: Approximately 60% of NFL collisions are head-to-head, contributing to high concussion rates.</p>
-                      <p style = "margin:0px;"><strong>Helmet Effectiveness</strong>: Virginia Tech research suggests modern helmets reduce concussion risks by 45-96%, though concussions remain common.</p>
-                      <p style = "margin:0px;"><strong>Player Health Concerns</strong>: Over the past decade, multiple former NFL players with a history of concussions have committed suicide, highlighting mental health risks.</p>
-                    </div>
-              </section>
-              <hr style = "margin:1px" width = "80%">
-              <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-              <h5 class = "modal-header subheader">Resources</h5>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://keep.lib.asu.edu/items/136446">Full Paper</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-
-<!------------------------- Belly Button Dashboard --------------------------------------10---->
-<center>
-  <div class="portfolio-modal modal fade" id="bellyButton" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="img/Arizona_State_University_Logo.png">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Data Visualization | D3.js & Plotly.js | Interactive Dashboards</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">Belly Button Biodiversity Dashboard</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin: auto;">
-                  This bootcamp project is an interactive dashboard that explores the Belly Button Biodiversity dataset, cataloging microbial species found in human navels. Using D3.js and Plotly.js, the dashboard provides insights into microbial diversity, showing the most prevalent and rare species across individuals.
-                </p>
-              </div>
-                <div style="text-align: center; margin-top: clamp(5px,1.04vw,20px);">
-                  <img src="img/bb_dash.gif" width="100%" style = "margin-bottom: 5px">
-                </div>
-                <p class = "modal-text textbox"> The interactive biodiversity dashboard in action</p>
-                <hr style = "margin:1px" width = "80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class = "modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/belly-button-challenge">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://rjlaughlin.github.io/belly-button-challenge/">Dashboard</a>
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/belly-button-challenge">GitHub</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-<!------------------------- Macros --------------------------------------12---->
-<center>
-  <div class="portfolio-modal modal fade" id="macros" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class = "header-container">
-                  <img class = "logo" src="img/Arizona_State_University_Logo.png">
-                  <div class = "key-skills">
-                    <strong>Key Skills: Process Automation | VBA | Data Management</strong>
-                  </div>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">Juggernaut Macros</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin: auto;">
-                  This macro-based spreadsheet automates key processes in managing Creo Parametric files and inventory data imports, improving efficiency and accuracy. Below is a list of included macros and their functions.
-                </p>
-              </div>
-                <h5 class = "modal-header subheader" style="margin-top:clamp(5px,1.04vw,20px)">Included Macros</h5>
-                <div class = "modal-text">
-                <ul style="text-align: left; max-width: 800px; margin: auto; list-style-position: inside;">
-                  <li><strong>Copy Files:</strong> Copies the latest version of Creo Parametric files and stores them in a designated folder.</li>
-                  <li><strong>Change Creo Version:</strong> Updates the index number of a Creo Parametric file to a user-specified version.</li>
-                  <li><strong>Audit Release Directory:</strong> Moves files from the Release directory to the Archive directory based on file name and type.</li>
-                </ul>
-              </div>
-                <!-- <div style="text-align: center; margin-top: 20px;">
-                  <img src="img/juggernaut_macros.png" width="100%">
-                </div>
-                <p style="background-color:gray;padding:5px;color:white;margin-top: 5px; text-align: center;">Screenshot of the macro-based spreadsheet</p> -->
-                <hr style = "margin:1px" width = "80%">
-                <span class = "modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/JG-Improve">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/JG-Improve">GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-<!------------------------- Other Design Projects --------------------------------------11---->
-<center>
-  <div class="portfolio-modal modal fade" id="Other_Design_Projects" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                  <div class = "key-skills" style="display: block !important; margin-left: auto !important;text-align: right !important;">
-                    <strong>Key Skills: 3D Modeling | Data-Driven Design | Process Optimization</strong>
-                </div>
-                <hr class = "modal-line">
-                <h4 class = "modal-header">My Other Design Projects</h4>
-                <div class = "modal-text">
-                <p style="color: #231f20; text-align: left; max-width: 800px; margin-bottom:0px !important">
-                  Throughout my career, I have contributed to various mechanical design projects that involved concept development, prototyping, and product launch. Many of these experiences align with data analysis and business intelligence, as they required a systematic approach to problem-solving, leveraging data for decision-making, and optimizing processes for efficiency.
-                </p>
-                </div>
-                <section id="hubbell" style="text-align: center !important;">
-                  <div style="display: flex; justify-content: center; align-items: center;">
-                    <img src="https://rjlaughlin.com/portfolio/img/hubbell-logo.png" style=" height:clamp(50px,7.81vw,150px); margin-top:5px;display: block; padding: 0;">
-                  </div>
-                  <hr style = "margin-top: 5px; width: 80%;">
-                  <div>
-                    <img src="https://rjlaughlin.com/portfolio/img/Hubbell1.png" width="100%">
-                      <p class = "modal-text textbox">The Two-Gang Extender with Swing Arms improves ease of device installation. <a href="https://patents.google.com/patent/US20240162697A1/en?oq=(US20240162697A1)" style="color: white; text-decoration: underline;">Patent Link</a></p>
-                  </div>
-                  <div style="display: grid; grid-template-columns: repeat(3, 1fr); justify-items: center; gap: 20px; align-items: center; margin-top: 40px;">
-                    <img src="https://rjlaughlin.com/portfolio/img/Hubbell2.png" width="100%">
-                    <img src="https://rjlaughlin.com/portfolio/img/Hubbell3.png" width="100%">
-                    <img src="https://rjlaughlin.com/portfolio/img/Hubbell4.png" width="100%">
-                  </div>
-                    <p class = "modal-text textbox">Weatherproof products concepts designed at Hubbell</p>
-                </section>
-                <hr style = "margin-top: 0px; width: 100%;">
-                <section id="fluidic-energy">
-                  <img src="https://rjlaughlin.com/portfolio/img/FE_Logo.png" style = "width:clamp(200px,31.25vw,600px); margin-top: clamp(5px,1.04vw,20px);margin-bottom: 0px !important; padding: 0;">
-                  <hr style = "margin-top: 5px; width: 80%;">
-                  <div style="display: grid; grid-template-columns: repeat(2, 1fr); justify-items: center; align-items: center; margin-top: 10px;">
-                    <img src="https://rjlaughlin.com/portfolio/img/FE_1.png" width="50%">
-                    <img src="https://rjlaughlin.com/portfolio/img/FE_2.png" width="100%">
-                    <img src="https://rjlaughlin.com/portfolio/img/FE_3.png" width="100%">
-                    <img src="https://rjlaughlin.com/portfolio/img/FE_4.png" width="100%">
-                    <img src="https://rjlaughlin.com/portfolio/img/FE_5.png" width="100%">
-                    <img src="https://rjlaughlin.com/portfolio/img/FE_6.png" width="100%">
-                  </div>
-                    <p class = "modal-text textbox">I designed injection molded parts and sheet metal cabinets/enclosures during my time at Fluidic.</p>
-                </section>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-<!------------------------- BOOTCAMP --------------------------------------12---->
-<center>
-  <div class="portfolio-modal bootcamp modal fade" id="bootcamp" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content" style = "background-color: black; border:2px solid;border-color: white; color: white;">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                  <div class = "key-skills" style="display: block !important; margin-left: auto !important;text-align: right !important;">
-                    <strong>Key Skills: 3D Modeling | Data-Driven Design | Process Optimization</strong>
-                  </div>
-                <hr class = "modal-line" style = "border-color: white !important; color:white !important;">
-                <h4 class = "modal-header">Bootcamp Projects</h4>
-                <!-- <div class = "modal-text" style="color:white !important">
-                <p style="color: white !important; text-align: left; max-width: 800px; margin-bottom:0px !important">
-                  Throughout my career, I have contributed to various mechanical design projects that involved concept development, prototyping, and product launch. Many of these experiences align with data analysis and business intelligence, as they required a systematic approach to problem-solving, leveraging data for decision-making, and optimizing processes for efficiency.
-                </p>
-                </div> -->
-
-                <section style = "background-color: black;" id="portfolio">
-                <div class="container">
-                <div id="portfolio-items" class="row">
-                  <div class="col-md-4 col-sm-6 portfolio-item show column data ">
-                    <a class="portfolio-link" data-toggle="modal" href="#bellyButton">
-                      <div class="portfolio-hover">
-                        <div class="portfolio-hover-content">
-                          <p class="explanation_portfolio"><strong>Belly Button Biodiversity Dashboard</strong></p>
-                          <hr>
-                          <p class="explanation_portfolio">Interactive dashboard cataloging microbial species found in human navels.</p>
-                        </div>
-                      </div>
-                      <img class="img-fluid" src="img/bubble.png" alt="">
-                    </a>
-                  </div>
-                  <div class="col-md-4 col-sm-6 portfolio-item show column data">
-                    <a class="portfolio-link" data-toggle="modal" href="#crowdfunding" style="background-color: white;">
-                      <div class="portfolio-hover">
-                        <div class="portfolio-hover-content">
-                          <p class="explanation_portfolio"><strong>Crowdfunding ETL Project</strong></p>
-                          <hr>
-                          <p class="explanation_portfolio">Built an Extract, Transform, Load pipeline to process crowdfunding data</p>
-                        </div>
-                      </div>
-                      <img class="img-fluid" src="img/funnel.png" style = "object-fit: contain; transform: scale(0.95);" alt="">
-                    </a>
-                  </div>
-
-                  <div class="col-md-4 col-sm-6 portfolio-item show column data">
-                    <a class="portfolio-link" data-toggle="modal" href="#credit-risk" style="background-color: white;">
-                      <div class="portfolio-hover">
-                        <div class="portfolio-hover-content">
-                          <p class="explanation_portfolio"><strong>Credit Risk Classification Analysis</strong></p>
-                          <hr>
-                          <p class="explanation_portfolio">Generated a machine learning model to classify credit loans as Healthy or High Risk of Defaulting</p>
-                        </div>
-                      </div>
-                      <img class="img-fluid" src="img/scale.jpg" style = "object-fit: contain; transform: scale(0.95);" alt="">
-                    </a>
-                  </div>
-
-                  <div class="col-md-4 col-sm-6 portfolio-item show column data">
-                    <a class="portfolio-link" data-toggle="modal" href="#crypto-clustering">
-                      <div class="portfolio-hover">
-                        <div class="portfolio-hover-content">
-                          <p class="explanation_portfolio"><strong>Crypto Clustering</strong></p>
-                          <hr>
-                          <p class="explanation_portfolio">Explores the impact of price changes on cryptocurrency clustering.</p>
-                        </div>
-                      </div>
-                      <img class="img-fluid" src="https://assets.toptal.io/images?url=https%3A%2F%2Fbs-uploads.toptal.io%2Fblackfish-uploads%2Fcomponents%2Fblog_post_page%2F4087184%2Fcover_image%2Fregular_1708x683%2FUntitled-c7f4c86ddb44556b00a31a37e4219c3d.png" style = "object-fit: cover" alt="">
-                    </a>
-                  </div>
-
-                  <div class="col-md-4 col-sm-6 portfolio-item show column data">
-                    <a class="portfolio-link" data-toggle="modal" href="#deep-learning">
-                      <div class="portfolio-hover">
-                        <div class="portfolio-hover-content">
-                          <p class="explanation_portfolio"><strong>Neural Network Model</strong></p>
-                          <hr>
-                          <p class="explanation_portfolio">Developed a neural network model that predicts the success of applicants funded by a charitable organization</p>
-                        </div>
-                      </div>
-                      <img class="img-fluid" src="https://www.imsl.com/sites/default/files/image/2021-01/social-blog-neural-networks-november.jpg" style = "object-fit: cover" alt="">
-                    </a>
-                  </div>
-
-                </div>
-                </div>
-                </section>
-
-
-
-                <hr style = "margin-top: 0px; width: 100%;">
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-
-<!------------------------- CROWDFUNDING ETL PROJECT --------------------------------------->
-<center>
-  <div class="portfolio-modal modal fade" id="crowdfunding" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class="header-container">
-                  <img class="logo" src="img/Arizona_State_University_Logo.png">
-                  <div class="key-skills">
-                    <strong>Key Skills: Extract, Transform, Load (ETL) | Python | SQL | PostgreSQL</strong>
-                  </div>
-                </div>
-                <hr class="modal-line">
-                <h4 class="modal-header" style="text-align: center">Crowdfunding ETL Project</h4>
-                <div class="modal-text">
-                  <p class="modal-text" style="max-width: 100%;">This project involves building an Extract, Transform, Load (ETL) pipeline to process crowdfunding data. Using Python tools such as pandas, dictionary methods, and regular expressions, the data is extracted, transformed, and loaded into a PostgreSQL database.</p>
-                  <p class="modal-text" style="margin-top:0; margin-bottom:0;"><strong>Key Features:</strong></p>
-                  <ul style="margin-top:0; margin-bottom:0.78125vw; list-style-position: inside;">
-                    <li><strong>DataFrame Creation:</strong> Extracts and transforms category, subcategory, campaign, and contact data into structured DataFrames.</li>
-                    <li><strong>Database Creation:</strong> Defines a PostgreSQL database schema, loads the transformed data into tables, and verifies accuracy through SQL queries.</li>
-                  </ul>
-                  <p style="margin-top:0; margin-bottom:0;"><strong>Technologies Used:</strong></p>
-                  <ul style="margin-top:0; margin-bottom:0.78125vw; list-style-position: inside;">
-                    <li>Python, Pandas, NumPy for data processing.</li>
-                    <li>Regular Expressions and Dictionary Methods for data transformation.</li>
-                    <li>PostgreSQL for database management.</li>
-                    <li>QuickDBD for Entity Relationship Diagram (ERD) creation.</li>
-                  </ul>
-                  <p style="margin-top:0; margin-bottom:1.04vw;">The final outputs include CSV files, a PostgreSQL database schema, and SQL queries for data validation.</p>
-                </div>
-                <div style="text-align: center; margin-top: 0.52vw;">
-                  <img src="img/ERD.png" width="100%">
-                </div>
-                <p class="modal-text textbox" width="100%">Entity Relationship Diagram (ERD) showcasing database structure</p>
-                <hr style="margin:1px" width="80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class="modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/Crowdfunding_ETL">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/Crowdfunding_ETL">GitHub</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-<!------------------------- CREDIT RISK CLASSIFICATION ANALYSIS --------------------------------------->
-<center>
-  <div class="portfolio-modal modal fade" id="credit-risk" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class="header-container">
-                  <img class="logo" src="img/Arizona_State_University_Logo.png">
-                  <div class="key-skills">
-                    <strong>Key Skills: Machine Learning | Data Preprocessing | Logistic Regression</strong>
-                  </div>
-                </div>
-                <hr class="modal-line">
-                <h4 class="modal-header" style="text-align: center">Credit Risk Classification Analysis</h4>
-                <div class="modal-text">
-                  <p class="modal-text" style="max-width: 100%;">
-                    The purpose of this analysis was to generate a machine learning model to classify credit loans as Healthy or High Risk of Defaulting. Financial information such as loan size, interest rate, income, debt-to-income, number of accounts, and derogatory marks were used as evaluation criteria.
-                  </p>
-                  <p style = "margin-bottom:5px" class="modal-text">Key steps in the machine learning process included:</p>
-                  <ul>
-                    <li>Data preprocessing and feature selection (establishing X and y variables).</li>
-                    <li>Splitting the dataset into training and testing sets.</li>
-                    <li>Training a logistic regression model and evaluating performance using accuracy, precision, and recall.</li>
-                    <li>Interpreting results and making recommendations based on model performance.</li>
-                  </ul>
-                  <h5 class = "modal-header">Results</h5>
-                  <p style = "margin:0"><strong>Confusion Matrix</strong></p>
-                  <img src="img/confusion_matrix.png" style = "width: 100%;max-width: 500px; margin-bottom:10px">
-                  <p style = "margin: 0"><strong>Classification Report</strong></p>
-                  <ul>
-                    <li><strong>Precision</strong> - Healthy: 1.00 | High-Risk Loan: 0.84</li>
-                    <li><strong>Recall</strong> - Healthy: 0.99 | High-Risk Loan: 0.94</li>
-                    <li><strong>F1-score</strong> - Healthy: 1.00 | High-Risk Loan: 0.89</li>
-                    <li><strong>Accuracy</strong>: 0.99</li>  
-                    <p style ="margin-top: 5px;margin-bottom: 0;"><strong>Macro Avg</strong>: Precision (0.92), Recall (0.97), F1-score (0.94)</p>
-                    <p style ="margin: 0"><strong>Weighted Avg</strong>: Precision (0.99), Recall (0.99), F1-score (0.99)</p>
-                </ul>
-                  <h5 class = "modal-header">Summary</h5>
-                  <p style ="margin:0">The logistic regression model performed exceptionally well with an accuracy of 99%. It correctly classifies 94% of all high-risk loans, which is an impressive recall rate. However, its High-Risk precision score is 84%, meaning some healthy loans may be misclassified as high-risk.</p>
-                  <p style ="margin-top:5px;margin-bottom:0">This model is suitable for deployment if recall is prioritized over precision. If minimizing the risk of approving high-risk loans is the goal, this model is a strong candidate. However, alternative models should be explored if false positives (misclassifying healthy loans) are a concern.</p>
-                </div>
-                <hr style="margin:1px" width="80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class="modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/credit-risk-classification">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/credit-risk-classification">GitHub</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-<!------------------------- CRYPTO CLUSTERING --------------------------------------->
-<center>
-  <div class="portfolio-modal modal fade" id="crypto-clustering" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class="header-container">
-                  <img class="logo" src="img/Arizona_State_University_Logo.png">
-                  <div class="key-skills">
-                    <strong>Key Skills: Unsupervised Learning | K-Means Clustering | PCA | Data Visualization</strong>
-                  </div>
-                </div>
-                <hr class="modal-line">
-                <h4 class="modal-header" style="text-align: center">Crypto Clustering Challenge</h4>
-                <div class="modal-text">
-                  <p class="modal-text" style="max-width: 100%; margin-bottom: 0">
-                    This project explores the impact of 24-hour and 7-day price changes on cryptocurrency clustering using unsupervised learning techniques. The objective is to determine whether cryptocurrencies can be grouped based on their price fluctuations using K-Means and PCA.
-                  </p>
-                  <h5 class = "modal-header" style = "margin-top:0.26vw">Project Workflow</h5>
-                  <ul>
-                    <li><strong>Data Preparation:</strong> Imported and cleaned <code>crypto_market_data.csv</code>, then standardized features using <code>StandardScaler()</code>.</li>
-                    <li><strong>Clustering with K-Means:</strong> Used the Elbow Method to determine the optimal number of clusters (k). Applied K-Means clustering and visualized results.</li>
-                    <li><strong>Dimensionality Reduction with PCA:</strong> Reduced features to three principal components and reapplied K-Means clustering.</li>
-                    <li><strong>Results Comparison:</strong> Evaluated clustering effectiveness before and after PCA.</li>
-                  </ul>
-                  <h5 class = "modal-header">Analysis Findings</h5>
-                  <ul>
-                    <li>Optimal number of clusters: 4 (identified using the Elbow Method).</li>
-                    <li>PCA retained a high level of variance while improving clustering efficiency.</li>
-                    <li>Some clusters showed clear separation, indicating distinct price movement patterns.</li>
-                  </ul>
-                  <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0px; align-items: center;">
-                    <img src="img/crypto-clustering-1.png" width="100%" style = "margin-bottom: 0px;">
-                    <img src="img/crypto-clustering-2.png" width="100%" style = "margin-bottom: 0px;">
-                  </div>
-                  <p class = "modal-text textbox" style ="margin-top:5px">Charts showcasing K-Means clustering before and after PCA.</p>
-
-                <hr style="margin:1px" width="80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class="modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/CryptoClustering">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/CryptoClustering">GitHub</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-<!------------------------- DEEP LEARNING CHALLENGE--------------------------------------->
-<center>
-  <div class="portfolio-modal modal fade" id="deep-learning" tabindex="-1" role="dialog" style="display: none;" aria-hidden="true">
-    <div class="modal-dialog h-100">
-      <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-          <div class="lr">
-            <div class="rl"></div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-10 mx-auto">
-              <div class="modal-body">
-                <div class="header-container">
-                  <img class="logo" src="img/Arizona_State_University_Logo.png">
-                  <div class="key-skills">
-                    <strong>Key Skills: Deep Learning | Neural Networks | Model Optimization</strong>
-                  </div>
-                </div>
-                <hr class="modal-line">
-                <h4 class="modal-header" style="text-align: center">Neural Network Model for Alphabet Soup</h4>
-                <div class="modal-text">
-                  <p class="modal-text" style="max-width: 100%;">
-                    The objective of this analysis was to develop a neural network model that predicts the success of applicants funded by the charitable organization Alphabet Soup. The model evaluates organizations based on various features such as application type, affiliation, classification, use case, organization, status, income amount, special considerations, and requested funding amount. Identification fields like EIN and name were removed as they did not contribute to prediction accuracy.
-                  </p>
-                  <p class="modal-text" style = "margin-top:0">
-                    The neural network model consisted of an input layer based on the preprocessed dataset, followed by two hidden layers with 16 and 8 neurons, respectively, both using the ReLU activation function. The output layer contained a single neuron with a sigmoid activation function. The model was compiled using binary cross-entropy as the loss function, Adam as the optimizer, and accuracy as the evaluation metric.
-                  </p>
-                  <h5 class = "modal-header">Training and Performance</h5>
-                  <ul>
-                    <li>Number of epochs: 100.</li>
-                    <li>Final Loss: 0.5612.</li>
-                    <li>Final Accuracy: 72.28%.</li>
-                  </ul>
-                  <h5 class = "modal-header">Summary</h5>
-                  <p class="modal-text" style = "margin-top:0">
-                    The deep learning model demonstrated predictive capabilities, but alternative models such as Support Vector Machines (SVM), Random Forest, or K-Nearest Neighbors (KNN) may be explored for improved classification performance.
-                  </p>
-                  <p class="modal-text" style = "margin:0">
-                    Several optimization attempts were made to improve performance. Adjustments included modifying the number of neurons in hidden layers, experimenting with additional hidden layers, testing alternative activation functions like tanh and swish, trying different optimizers, and varying the number of epochs to balance underfitting and overfitting. Despite these efforts, accuracy remained stable at around 72%.
-                  </p>
-                </div>
-                <hr style="margin:1px" width="80%">
-                <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-                <span class="modal-text">The source code of the project is available on <a href="https://github.com/rjlaughlin/deep-learning-challenge">GitHub</a>.</span>
-                <div style="margin-top: 2px;">
-                  <a class="btn btn-secondary btn text-uppercase js-scroll-trigger" href="https://github.com/rjlaughlin/deep-learning-challenge">GitHub</a>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</center>
-
-
-
-<script src="https://d3js.org/d3.v7.min.js"></script>
-<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
-  
-<!-- jQuery library -->
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
-<!-- Popper JS -->
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-
-<!-- Bootstrap JavaScript -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
-
-<script src="js/app.js"></script>
-
+  <script src="/js/site.js"></script>
 </body>
-
 </html>

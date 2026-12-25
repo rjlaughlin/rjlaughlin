@@ -1,6 +1,6 @@
 {
-    "name": "Riley Laughlin's Analytics Portfolio",
-    "short_name": "Portfolio",
+    "name": "Riley Laughlin — Analytics & Automation",
+    "short_name": "Riley Laughlin",
     "icons": [
       {
         "src": "portfolio/img/icon-192.png",
@@ -13,7 +13,7 @@
         "type": "image/png"
       }
     ],
-    "theme_color": "#ffffff",
-    "background_color": "#ffffff",
+    "theme_color": "#1E3A5F",
+    "background_color": "#F8FAFC",
     "display": "standalone"
   }
