@@ -73,12 +73,12 @@
         <div class="work-grid" id="project-grid" style="margin-top:1.8rem;">
           <button class="work-tile flagship" type="button" id="ff-commissioner" data-categories="ai" data-dialog="dialog-ff">
             <span class="work-visual">
-              <img src="/portfolio/img/ff_flagship.webp" alt="Fantasy Football Commissioner Assistant product overview">
+              <img src="/portfolio/img/ff_flagship.webp" alt="FF Commish product overview">
             </span>
             <span class="work-copy">
-              <strong>Fantasy Football Commissioner Assistant</strong>
+              <strong>FF Commish</strong>
               <span class="work-meta">Next.js · TypeScript · Supabase / Postgres</span>
-              <span class="work-desc">League management tools with automated weekly NFL data pipelines and commissioner recaps.</span>
+              <span class="work-desc">Live ESPN/Sleeper league and player stats plus a searchable Commissioner Library of member relationships and league lore, with recaps as a set-once, auto-updating PNG URL that works around ESPN blocking custom HTML, and automated dues, scheduling, and reminders.</span>
             </span>
           </button>
 
@@ -126,17 +126,6 @@
             </span>
           </button>
 
-          <button class="work-tile" type="button" id="citibike" data-categories="bi" data-dialog="dialog-citibike">
-            <span class="work-visual ratio-citi">
-              <img src="/portfolio/img/citibike_1_tile.webp" alt="Citi Bike rides by hour and day">
-            </span>
-            <span class="work-copy">
-              <strong>Citi Bike Ride Analysis</strong>
-              <span class="work-meta">Tableau · 2024–25 · NYC trip data</span>
-              <span class="work-desc">Ride volume, peak hours, and station demand across three winter months.</span>
-            </span>
-          </button>
-
           <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-bitcoin">
             <span class="work-visual">
               <img src="/portfolio/img/bitcoin_volatility.webp" alt="Bitcoin and ETF percentage change chart">
@@ -145,17 +134,6 @@
               <strong>Bitcoin Analysis</strong>
               <span class="work-meta">Python · Plotly · market data</span>
               <span class="work-desc">Price history, volatility, and ETF comparison from public market sources.</span>
-            </span>
-          </button>
-
-          <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-quakes">
-            <span class="work-visual">
-              <img src="/portfolio/img/earthquake_map.webp" alt="USGS earthquake map">
-            </span>
-            <span class="work-copy">
-              <strong>Earthquake Data Visualization</strong>
-              <span class="work-meta">Leaflet · USGS API</span>
-              <span class="work-desc">Mapped earthquake events by magnitude and depth.</span>
             </span>
           </button>
         </div>
@@ -167,17 +145,17 @@
     <div class="dialog-head">
       <div>
         <p class="case-meta">Next.js · TypeScript · Supabase / Postgres</p>
-        <h2 id="ff-title">Fantasy Football Commissioner Assistant</h2>
+        <h2 id="ff-title">FF Commish</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
     </div>
     <div class="dialog-body">
-      <p>A full-stack league management app for fantasy football commissioners. It connects league data, tracks dues and members, and runs an automated weekly pipeline that pulls NFL results and produces a commissioner recap.</p>
+      <p>FF Commish is a full-stack app for fantasy football commissioners. It combines live ESPN and Sleeper league and player stats with a searchable Commissioner Library of real member relationships and league lore.</p>
       <ul>
+        <li>Weekly recaps render as a set-once, auto-updating PNG URL, which works around ESPN blocking custom HTML.</li>
+        <li>Admin automation handles dues, scheduling, and reminders.</li>
         <li>Next.js and TypeScript front end, with Clerk sign-in and Supabase/Postgres for league records.</li>
         <li>Inngest jobs fetch the week’s league results and generate recaps on a Tuesday schedule after Monday Night Football.</li>
-        <li>League tools cover onboarding, members, dues collection, settings, and a commissioner library of past recaps.</li>
-        <li>The recap pipeline plans, drafts, edits, and revises the weekly write-up from the league’s matchup and standings data.</li>
       </ul>
       <p class="stack-line">Next.js · TypeScript · Supabase / Postgres · Inngest · Clerk</p>
       <p><a class="btn btn-secondary" href="https://ff-rjlaughlin.vercel.app" target="_blank" rel="noopener noreferrer">Open the live app</a></p>
@@ -302,30 +280,6 @@
     </div>
   </dialog>
 
-  <dialog class="case-dialog" id="dialog-citibike" aria-labelledby="bike-title">
-    <div class="dialog-head">
-      <div>
-        <p class="case-meta">Tableau · Nov 2024 – Jan 2025</p>
-        <h2 id="bike-title">Citi Bike Ride Analysis</h2>
-      </div>
-      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
-    </div>
-    <div class="dialog-body">
-      <p>Tableau analysis of New York Citi Bike trips from November 2024 through January 2025, covering ride distribution, peak hours, and station demand.</p>
-      <div class="media-stack">
-        <img src="/portfolio/img/citibike_1.webp" alt="Citi Bike analysis view 1">
-        <img src="/portfolio/img/citibike_2.webp" alt="Citi Bike analysis view 2">
-        <img src="/portfolio/img/citibike_3.webp" alt="Citi Bike analysis view 3">
-      </div>
-      <ul>
-        <li>Most trips started and ended in Manhattan, with more dispersed destinations.</li>
-        <li>5 PM was the peak hour, followed by 6 PM and 4 PM.</li>
-        <li>Central Park was a top round-trip destination.</li>
-      </ul>
-      <p><a class="btn btn-secondary" href="https://public.tableau.com/app/profile/riley.laughlin/viz/CitiBikeAnalysis-RL/Story1" target="_blank" rel="noopener noreferrer">Open Tableau story</a></p>
-    </div>
-  </dialog>
-
   <dialog class="case-dialog" id="dialog-nfl" aria-labelledby="nfl-title">
     <div class="dialog-head">
       <div>
@@ -390,24 +344,6 @@
       <div class="cta-row">
         <a class="btn btn-secondary" href="https://cmagor1819.github.io/team-7-project3/" target="_blank" rel="noopener noreferrer">Dashboard</a>
         <a class="btn btn-secondary" href="https://github.com/Cmagor1819/team-7-project3" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </div>
-  </dialog>
-
-  <dialog class="case-dialog" id="dialog-quakes" aria-labelledby="quake-title">
-    <div class="dialog-head">
-      <div>
-        <p class="case-meta">Leaflet · USGS API</p>
-        <h2 id="quake-title">Earthquake Data Visualization</h2>
-      </div>
-      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
-    </div>
-    <div class="dialog-body">
-      <p>Interactive Leaflet map of USGS earthquake events. Marker size and color represent magnitude and depth.</p>
-      <img src="/portfolio/img/earthquake_map.webp" alt="Interactive earthquake map screenshot">
-      <div class="cta-row">
-        <a class="btn btn-secondary" href="https://rjlaughlin.github.io/leaflet-challenge/" target="_blank" rel="noopener noreferrer">Live visualization</a>
-        <a class="btn btn-secondary" href="https://github.com/rjlaughlin/leaflet-challenge" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </dialog>

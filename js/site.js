@@ -103,7 +103,6 @@
     "#mrs": "dialog-mrs",
     "#ecn": "dialog-ecn",
     "#qms": "dialog-qms",
-    "#citibike": "dialog-citibike",
   };
   const hashedDialog = hashMap[window.location.hash];
   if (hashedDialog) {

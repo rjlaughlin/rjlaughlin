@@ -465,8 +465,6 @@ a.work-tile:focus-visible strong {
 
 .work-tile.flagship .work-visual { aspect-ratio: 16 / 9; }
 
-.work-visual.ratio-citi { aspect-ratio: 1600 / 947; }
-
 .work-visual img {
   width: 100%;
   height: 100%;
