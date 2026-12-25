@@ -14,7 +14,7 @@ The public navigation is Home, Portfolio, and Contact. Unlisted pages live at `/
 
 ## FF Commissioner Assistant
 
-The FF Commissioner Assistant case study is held off the live portfolio until a real product screenshot is available. When that asset exists, add it under `portfolio/img/`, restore the flagship tile and `#dialog-ff` case study in `portfolio/index.html`, and put the project back on the home featured-work section.
+The Fantasy Football Commissioner Assistant is the portfolio flagship and links to [https://ff-rjlaughlin.vercel.app](https://ff-rjlaughlin.vercel.app). The live app currently sends unsigned visitors to Clerk sign-in, so the flagship card uses a product overview image rather than a login screen. When a public product screenshot is available, replace `portfolio/img/ff_flagship.webp`.
 
 ## Stack
 

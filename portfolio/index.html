@@ -71,14 +71,25 @@
         </article>
 
         <div class="work-grid" id="project-grid" style="margin-top:1.8rem;">
-          <button class="work-tile flagship" type="button" id="citibike" data-categories="bi" data-dialog="dialog-citibike">
+          <button class="work-tile flagship" type="button" id="ff-commissioner" data-categories="ai" data-dialog="dialog-ff">
             <span class="work-visual">
-              <img src="/portfolio/img/citibike_1_tile.webp" alt="Citi Bike rides by hour and day">
+              <img src="/portfolio/img/ff_flagship.webp" alt="Fantasy Football Commissioner Assistant product overview">
             </span>
             <span class="work-copy">
-              <strong>Citi Bike Ride Analysis</strong>
-              <span class="work-meta">Tableau · 2024–25 · NYC trip data</span>
-              <span class="work-desc">Ride volume, peak hours, and station demand across three winter months.</span>
+              <strong>Fantasy Football Commissioner Assistant</strong>
+              <span class="work-meta">Next.js · TypeScript · Supabase / Postgres</span>
+              <span class="work-desc">League management tools with automated weekly NFL data pipelines and commissioner recaps.</span>
+            </span>
+          </button>
+
+          <button class="work-tile" type="button" id="mrs" data-categories="ai" data-dialog="dialog-mrs">
+            <span class="work-visual">
+              <img src="/portfolio/img/movies_poster.webp" alt="Movie recommendation system interface">
+            </span>
+            <span class="work-copy">
+              <strong>Movie Recommendation System</strong>
+              <span class="work-meta">Flask · Spark · TMDB</span>
+              <span class="work-desc">Collaborative and content-based recommendations from five seed titles.</span>
             </span>
           </button>
 
@@ -115,14 +126,14 @@
             </span>
           </button>
 
-          <button class="work-tile" type="button" data-categories="ai" data-dialog="dialog-mrs">
-            <span class="work-visual">
-              <img src="/portfolio/img/movies_poster.webp" alt="Movie recommendation system interface">
+          <button class="work-tile" type="button" id="citibike" data-categories="bi" data-dialog="dialog-citibike">
+            <span class="work-visual ratio-citi">
+              <img src="/portfolio/img/citibike_1_tile.webp" alt="Citi Bike rides by hour and day">
             </span>
             <span class="work-copy">
-              <strong>Movie Recommendation System</strong>
-              <span class="work-meta">Flask · Spark · TMDB</span>
-              <span class="work-desc">Collaborative and content-based recommendations from five seed titles.</span>
+              <strong>Citi Bike Ride Analysis</strong>
+              <span class="work-meta">Tableau · 2024–25 · NYC trip data</span>
+              <span class="work-desc">Ride volume, peak hours, and station demand across three winter months.</span>
             </span>
           </button>
 
@@ -151,6 +162,27 @@
       </div>
     </section>
   </main>
+
+  <dialog class="case-dialog" id="dialog-ff" aria-labelledby="ff-title">
+    <div class="dialog-head">
+      <div>
+        <p class="case-meta">Next.js · TypeScript · Supabase / Postgres</p>
+        <h2 id="ff-title">Fantasy Football Commissioner Assistant</h2>
+      </div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+    </div>
+    <div class="dialog-body">
+      <p>A full-stack league management app for fantasy football commissioners. It connects league data, tracks dues and members, and runs an automated weekly pipeline that pulls NFL results and produces a commissioner recap.</p>
+      <ul>
+        <li>Next.js and TypeScript front end, with Clerk sign-in and Supabase/Postgres for league records.</li>
+        <li>Inngest jobs fetch the week’s league results and generate recaps on a Tuesday schedule after Monday Night Football.</li>
+        <li>League tools cover onboarding, members, dues collection, settings, and a commissioner library of past recaps.</li>
+        <li>The recap pipeline plans, drafts, edits, and revises the weekly write-up from the league’s matchup and standings data.</li>
+      </ul>
+      <p class="stack-line">Next.js · TypeScript · Supabase / Postgres · Inngest · Clerk</p>
+      <p><a class="btn btn-secondary" href="https://ff-rjlaughlin.vercel.app" target="_blank" rel="noopener noreferrer">Open the live app</a></p>
+    </div>
+  </dialog>
 
   <dialog class="case-dialog" id="dialog-suns" aria-labelledby="suns-title">
     <div class="dialog-head">

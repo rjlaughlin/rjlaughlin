@@ -463,7 +463,8 @@ a.work-tile:focus-visible strong {
   aspect-ratio: 4 / 3;
 }
 
-.work-tile.flagship .work-visual,
+.work-tile.flagship .work-visual { aspect-ratio: 16 / 9; }
+
 .work-visual.ratio-citi { aspect-ratio: 1600 / 947; }
 
 .work-visual img {
@@ -805,12 +806,24 @@ dialog.case-dialog::backdrop {
   .nav-mobile { display: none !important; }
 
   .work-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     align-items: stretch;
   }
   .featured-grid { grid-template-columns: repeat(2, 1fr); }
-  .work-tile.flagship { grid-column: 1 / -1; }
+  .work-tile.flagship { grid-column: span 2; }
+  .featured-grid .work-tile.flagship { grid-column: 1 / -1; }
+  #project-grid .work-tile.flagship + .work-tile {
+    grid-template-rows: 1fr auto;
+  }
+  #project-grid .work-tile.flagship + .work-tile .work-visual {
+    aspect-ratio: auto;
+    min-height: 100%;
+  }
   .media-grid.three { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 720px) and (max-width: 959px) {
+  #project-grid .work-tile:last-child { grid-column: 1 / -1; }
 }
 
 @media (max-width: 719px) {
