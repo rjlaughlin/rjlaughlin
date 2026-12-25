@@ -66,25 +66,25 @@
         <article class="case-row" id="suns">
           <p class="case-meta">Phoenix Suns · 2025–26 · Tableau, SQL, Python</p>
           <h2>Customer Analytics &amp; Automation</h2>
-          <p>Tableau executive dashboards, SQL modeling, automated workflows, and support for the Dynamics 365 to Salesforce migration. Proprietary dashboards stay off this page.</p>
+          <p>From 2025 to 2026 I built Tableau executive dashboards, modeled reporting data in SQL, automated workflows, and supported the Dynamics 365 to Salesforce migration. Proprietary dashboards stay off this page.</p>
           <p><button class="btn btn-secondary" type="button" data-dialog="dialog-suns">Open case notes</button></p>
         </article>
 
         <div class="work-grid" id="project-grid" style="margin-top:1.8rem;">
-          <button class="work-tile flagship" type="button" id="ecn" data-categories="automation" data-dialog="dialog-ecn">
+          <button class="work-tile flagship" type="button" id="citibike" data-categories="bi" data-dialog="dialog-citibike">
             <span class="work-visual">
-              <img src="/portfolio/img/Picture5_tile.webp" alt="ECN import sheet generator userform">
+              <img src="/portfolio/img/citibike_1_tile.webp" alt="Citi Bike rides by hour and day">
             </span>
             <span class="work-copy">
-              <strong>ECN–Fishbowl Part Number Automation</strong>
-              <span class="work-meta">Juggernaut.Case · 2022–24 · VBA, SQL, Fishbowl</span>
-              <span class="work-desc">Replaced repeated Google Sheets entry with an import-ready Fishbowl file.</span>
+              <strong>Citi Bike Ride Analysis</strong>
+              <span class="work-meta">Tableau · 2024–25 · NYC trip data</span>
+              <span class="work-desc">Ride volume, peak hours, and station demand across three winter months.</span>
             </span>
           </button>
 
           <button class="work-tile" type="button" id="qms" data-categories="automation bi" data-dialog="dialog-qms">
             <span class="work-visual">
-              <img src="/portfolio/img/qms_4_poster.webp" alt="Hubbell 8D quality log">
+              <img class="fit-contain" src="/portfolio/img/QMS_2.webp" alt="Hubbell RTB quality metrics chart">
             </span>
             <span class="work-copy">
               <strong>Hubbell Quality Management System (8D)</strong>
@@ -93,14 +93,14 @@
             </span>
           </button>
 
-          <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-citibike">
+          <button class="work-tile" type="button" id="ecn" data-categories="automation" data-dialog="dialog-ecn">
             <span class="work-visual">
-              <img src="/portfolio/img/citibike_1_tile.webp" alt="Citi Bike rides by hour and day">
+              <img src="/portfolio/img/Picture5_tile.webp" alt="ECN import sheet generator userform">
             </span>
             <span class="work-copy">
-              <strong>Citi Bike Ride Analysis</strong>
-              <span class="work-meta">Tableau · 2024–25 · NYC trip data</span>
-              <span class="work-desc">Ride volume, peak hours, and station demand across three winter months.</span>
+              <strong>Juggernaut Macros &amp; ECN Automation</strong>
+              <span class="work-meta">Juggernaut.Case · 2022–24 · VBA, SQL, Creo, Fishbowl</span>
+              <span class="work-desc">Automated Creo file handling, release audits, and Fishbowl ECN imports.</span>
             </span>
           </button>
 
@@ -176,18 +176,43 @@
   <dialog class="case-dialog" id="dialog-ecn" aria-labelledby="ecn-title">
     <div class="dialog-head">
       <div>
-        <p class="case-meta">Juggernaut.Case · VBA, SQL, Fishbowl</p>
-        <h2 id="ecn-title">ECN–Fishbowl Part Number Automation</h2>
+        <p class="case-meta">Juggernaut.Case · VBA, SQL, Creo, Fishbowl</p>
+        <h2 id="ecn-title">Juggernaut Macros &amp; ECN Automation</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
     </div>
     <div class="dialog-body">
-      <p>Engineering change data lived in Google Sheets and had to be re-entered by hand. I built a VBA workflow that extracted ECN records, queried Fishbowl over SQL, and produced an import-ready file.</p>
-      <ul>
-        <li>Automated Fishbowl part-number entry and reduced transcription errors.</li>
-        <li>Moved released files into the designated release directory.</li>
-        <li>Gave engineers a faster audit path before ECN approval.</li>
-      </ul>
+      <p>I built a VBA workbook that handled Creo file prep, release-directory cleanup, and Fishbowl imports for Juggernaut engineering changes. The macros cut 3–4 hours from a typical project and replaced repeated manual file and data entry.</p>
+      <dl class="macro-list">
+        <div>
+          <dt>Copy Files</dt>
+          <dd>Copies the latest revision of each Creo <code>.prt</code>, <code>.asm</code>, <code>.drw</code>, and <code>.frm</code> file into a new Sandbox folder, so engineers start from the current files.</dd>
+        </div>
+        <div>
+          <dt>Change Creo Version</dt>
+          <dd>Renames one Creo file to a chosen version index, which corrects the Creo file number without a manual rename.</dd>
+        </div>
+        <div>
+          <dt>Change Creo Version — Folder</dt>
+          <dd>Resets every file in a Sandbox folder to version <code>.1</code>, preparing that set for the next edit cycle.</dd>
+        </div>
+        <div>
+          <dt>Collect Files</dt>
+          <dd>Walks a folder and its subfolders and lists every PDF path in a workbook, giving a complete drawing inventory.</dd>
+        </div>
+        <div>
+          <dt>Fishbowl Link Solo</dt>
+          <dd>Converts an <code>O:\</code> drawing path into the <code>file://</code> link Fishbowl expects, so the inventory record points at the released drawing.</dd>
+        </div>
+        <div>
+          <dt>Audit Release Directory</dt>
+          <dd>Finds superseded drawings, STP files, artwork, and work instructions in Release and moves the older revisions to Archive, leaving the current revision in place.</dd>
+        </div>
+        <div>
+          <dt>ECN Import Generator</dt>
+          <dd>Reads the ECN log, checks existing Fishbowl part numbers over SQL, and writes an import-ready file. It also moves selected PDFs, STPs, artwork, user drawings, work instructions, and quality documents into Release.</dd>
+        </div>
+      </dl>
       <div class="media-grid two">
         <figure>
           <img src="/portfolio/img/Picture5.webp" alt="ECN import sheet generator userform">
