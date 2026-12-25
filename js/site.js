@@ -59,8 +59,8 @@
     });
   }
 
-  const pills = document.querySelectorAll(".filter-pill");
-  const cards = document.querySelectorAll(".project-card");
+  const pills = document.querySelectorAll(".filter-btn");
+  const cards = document.querySelectorAll(".work-tile");
 
   pills.forEach(function (pill) {
     pill.addEventListener("click", function () {
@@ -98,9 +98,9 @@
   });
 
   const hashMap = {
-    "#ff-commissioner": "dialog-ff",
     "#suns": "dialog-suns",
     "#ecn": "dialog-ecn",
+    "#qms": "dialog-qms",
   };
   const hashedDialog = hashMap[window.location.hash];
   if (hashedDialog) {

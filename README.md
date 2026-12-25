@@ -12,6 +12,10 @@ This repository is the source for [rjlaughlin.com](https://rjlaughlin.com/), a s
 
 The public navigation is Home, Portfolio, and Contact. Unlisted pages live at `/consulting/` and `/design/`.
 
+## FF Commissioner Assistant
+
+The FF Commissioner Assistant case study is held off the live portfolio until a real product screenshot is available. When that asset exists, add it under `portfolio/img/`, restore the flagship tile and `#dialog-ff` case study in `portfolio/index.html`, and put the project back on the home featured-work section.
+
 ## Stack
 
 Static HTML5, one shared CSS stylesheet, and a small amount of vanilla JavaScript. No build step.

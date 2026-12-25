@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio | Riley Laughlin</title>
-  <meta name="description" content="Analytics, automation, and full-stack case studies by Riley Laughlin.">
+  <meta name="description" content="Analytics, automation, and systems case studies by Riley Laughlin.">
   <link rel="canonical" href="https://rjlaughlin.com/portfolio/">
   <link rel="icon" href="/portfolio/img/logo_2.png" type="image/png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
@@ -50,170 +50,118 @@
   <main id="main">
     <section class="page-hero">
       <div class="wrap">
-        <p class="eyebrow">Portfolio</p>
         <h1>Analytics &amp; Automation</h1>
-        <p class="lede">Case studies across full-stack products, workflow automation, and business intelligence.</p>
+        <p class="lede">Selected work in reporting, workflow automation, and applied analysis.</p>
         <div class="filter-row" role="toolbar" aria-label="Filter projects">
-          <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter-pill" type="button" data-filter="ai" aria-pressed="false">AI &amp; Full-Stack</button>
-          <button class="filter-pill" type="button" data-filter="automation" aria-pressed="false">Automation &amp; Systems</button>
-          <button class="filter-pill" type="button" data-filter="bi" aria-pressed="false">BI &amp; Analytics</button>
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; Full-Stack</button>
+          <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation &amp; Systems</button>
+          <button class="filter-btn" type="button" data-filter="bi" aria-pressed="false">BI &amp; Analytics</button>
         </div>
       </div>
     </section>
 
-    <section class="section" style="padding-top:0;">
-      <div class="wrap card-grid three" id="project-grid">
-        <button class="card project-card" type="button" id="ff-commissioner" data-categories="ai" data-dialog="dialog-ff">
-          <div class="card-media" style="display:grid; place-items:center; padding:1rem; background:#eef3f8;">
-            <div>
-              <p class="card-kicker">Flagship</p>
-              <strong>FF Commissioner Assistant</strong>
-            </div>
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">AI &amp; Full-Stack</p>
-            <h3>FF Commissioner Assistant</h3>
-            <p>Full-stack AI and data web app with league integrations and a fact-checked recap pipeline.</p>
-          </div>
-        </button>
+    <section class="section" style="padding-top:1.2rem;">
+      <div class="wrap">
+        <article class="case-row" id="suns">
+          <p class="case-meta">Phoenix Suns · 2025–26 · Tableau, SQL, Python</p>
+          <h2>Customer Analytics &amp; Automation</h2>
+          <p>Tableau executive dashboards, SQL modeling, automated workflows, and support for the Dynamics 365 to Salesforce migration. Proprietary dashboards stay off this page.</p>
+          <p><button class="btn btn-secondary" type="button" data-dialog="dialog-suns">Open case notes</button></p>
+        </article>
 
-        <button class="card project-card" type="button" id="suns" data-categories="bi automation" data-dialog="dialog-suns">
-          <div class="card-media" style="background:linear-gradient(160deg,#1e3a5f,#152a46); color:#fff; display:grid; place-items:center; padding:1.2rem; text-align:center;">
-            <strong>Phoenix Suns<br>Customer Analytics</strong>
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">BI &amp; Analytics</p>
-            <h3>Phoenix Suns — Customer Analytics &amp; Automation</h3>
-            <p>Tableau dashboards, SQL modeling, automated workflows, and a Dynamics 365 to Salesforce migration.</p>
-          </div>
-        </button>
+        <div class="work-grid" id="project-grid" style="margin-top:1.8rem;">
+          <button class="work-tile flagship" type="button" id="ecn" data-categories="automation" data-dialog="dialog-ecn">
+            <span class="work-visual">
+              <img src="/portfolio/img/Picture5_tile.webp" alt="ECN import sheet generator userform">
+            </span>
+            <span class="work-copy">
+              <strong>ECN–Fishbowl Part Number Automation</strong>
+              <span class="work-meta">Juggernaut.Case · 2022–24 · VBA, SQL, Fishbowl</span>
+              <span class="work-desc">Replaced repeated Google Sheets entry with an import-ready Fishbowl file.</span>
+            </span>
+          </button>
 
-        <button class="card project-card" type="button" id="ecn" data-categories="automation" data-dialog="dialog-ecn">
-          <div class="card-media">
-            <img class="contain" src="/portfolio/img/GS_FB_Logos.webp" alt="Google Sheets and Fishbowl">
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">Automation &amp; Systems</p>
-            <h3>ECN–Fishbowl Part Number Automation</h3>
-            <p>VBA and SQL automation that replaced multi-step Google Sheets entry for Fishbowl imports.</p>
-          </div>
-        </button>
+          <button class="work-tile" type="button" id="qms" data-categories="automation bi" data-dialog="dialog-qms">
+            <span class="work-visual">
+              <img src="/portfolio/img/qms_4_poster.webp" alt="Hubbell 8D quality log">
+            </span>
+            <span class="work-copy">
+              <strong>Hubbell Quality Management System (8D)</strong>
+              <span class="work-meta">Hubbell · 2019–21 · VBA, 8D</span>
+              <span class="work-desc">31 issues resolved, 82% complete, 62-day average time to close.</span>
+            </span>
+          </button>
 
-        <button class="card project-card" type="button" data-categories="automation bi" data-dialog="dialog-qms">
-          <div class="card-media">
-            <img class="contain" src="/portfolio/img/QMS_1.webp" alt="Hubbell quality log">
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">Automation &amp; Systems</p>
-            <h3>Hubbell Quality Management System (8D)</h3>
-            <p>Automated VBA tracker for 8D issue resolution, cycle time, and completion status.</p>
-          </div>
-        </button>
+          <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-citibike">
+            <span class="work-visual">
+              <img src="/portfolio/img/citibike_1_tile.webp" alt="Citi Bike rides by hour and day">
+            </span>
+            <span class="work-copy">
+              <strong>Citi Bike Ride Analysis</strong>
+              <span class="work-meta">Tableau · 2024–25 · NYC trip data</span>
+              <span class="work-desc">Ride volume, peak hours, and station demand across three winter months.</span>
+            </span>
+          </button>
 
-        <button class="card project-card" type="button" data-categories="bi" data-dialog="dialog-citibike">
-          <div class="card-media">
-            <img class="contain" src="/portfolio/img/citibike_4.webp" alt="Citi Bike popular trips visualization">
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">BI &amp; Analytics</p>
-            <h3>Citi Bike Ride Analysis</h3>
-            <p>Tableau story covering ride distribution, peak hours, and station demand in New York.</p>
-          </div>
-        </button>
+          <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-nfl">
+            <span class="work-visual">
+              <img src="/portfolio/img/NFL_2.webp" alt="NFL concussions by year chart">
+            </span>
+            <span class="work-copy">
+              <strong>NFL Concussion Research</strong>
+              <span class="work-meta">ASU KEEP · thesis · player safety</span>
+              <span class="work-desc">Concussion trends, rule changes, and longer-term injury effects in the NFL.</span>
+            </span>
+          </button>
 
-        <button class="card project-card" type="button" data-categories="bi" data-dialog="dialog-nfl">
-          <div class="card-media">
-            <img class="contain" src="/portfolio/img/NFL_2.webp" alt="NFL concussion trend chart">
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">BI &amp; Analytics</p>
-            <h3>NFL Concussion Research</h3>
-            <p>ASU KEEP thesis on concussion impact, rule changes, and player safety in professional football.</p>
-          </div>
-        </button>
+          <button class="work-tile" type="button" data-categories="ai" data-dialog="dialog-mrs">
+            <span class="work-visual">
+              <img src="/portfolio/img/movies_poster.webp" alt="Movie recommendation system interface">
+            </span>
+            <span class="work-copy">
+              <strong>Movie Recommendation System</strong>
+              <span class="work-meta">Flask · Spark · TMDB</span>
+              <span class="work-desc">Collaborative and content-based recommendations from five seed titles.</span>
+            </span>
+          </button>
 
-        <button class="card project-card" type="button" data-categories="ai" data-dialog="dialog-mrs">
-          <div class="card-media">
-            <img class="contain" src="/portfolio/img/mrs.webp" alt="Movie recommendation system icon">
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">AI &amp; Full-Stack</p>
-            <h3>Movie Recommendation System</h3>
-            <p>Collaborative and content-based recommenders with a Flask interface and TMDB catalog data.</p>
-          </div>
-        </button>
+          <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-bitcoin">
+            <span class="work-visual">
+              <img src="/portfolio/img/bitcoin_volatility.webp" alt="Bitcoin and ETF percentage change chart">
+            </span>
+            <span class="work-copy">
+              <strong>Bitcoin Analysis</strong>
+              <span class="work-meta">Python · Plotly · market data</span>
+              <span class="work-desc">Price history, volatility, and ETF comparison from public market sources.</span>
+            </span>
+          </button>
 
-        <button class="card project-card" type="button" data-categories="bi" data-dialog="dialog-bitcoin">
-          <div class="card-media">
-            <img class="contain" src="/portfolio/img/bitcoin_dashboard.webp" alt="Bitcoin analysis dashboard">
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">BI &amp; Analytics</p>
-            <h3>Bitcoin Analysis</h3>
-            <p>Historical price, volatility, and search-interest views built from market and ETF data.</p>
-          </div>
-        </button>
-
-        <button class="card project-card" type="button" data-categories="bi" data-dialog="dialog-quakes">
-          <div class="card-media">
-            <img class="contain" src="/portfolio/img/earthquakes.webp" alt="Earthquake map visualization">
-          </div>
-          <div class="card-body">
-            <p class="card-kicker">BI &amp; Analytics</p>
-            <h3>Earthquake Data Visualization</h3>
-            <p>Leaflet map of USGS earthquake events, sized and colored by magnitude and depth.</p>
-          </div>
-        </button>
+          <button class="work-tile" type="button" data-categories="bi" data-dialog="dialog-quakes">
+            <span class="work-visual">
+              <img src="/portfolio/img/earthquake_map.webp" alt="USGS earthquake map">
+            </span>
+            <span class="work-copy">
+              <strong>Earthquake Data Visualization</strong>
+              <span class="work-meta">Leaflet · USGS API</span>
+              <span class="work-desc">Mapped earthquake events by magnitude and depth.</span>
+            </span>
+          </button>
+        </div>
       </div>
     </section>
   </main>
 
-  <dialog class="case-dialog" id="dialog-ff" aria-labelledby="ff-title">
-    <div class="dialog-head">
-      <div>
-        <p class="card-kicker">Flagship case study</p>
-        <h2 id="ff-title">FF Commissioner Assistant</h2>
-      </div>
-      <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
-    </div>
-    <div class="dialog-body">
-      <p>A full-stack AI and data web app for fantasy football commissioners. The product connects league data, generates weekly recaps, and keeps published copy grounded in official stats.</p>
-      <div class="ff-visual">
-        <p class="ff-visual-note">Visual slot — replace this summary graphic with live product screenshots when ready.</p>
-        <div class="pipeline">
-          <div class="pipeline-step"><span class="step-num">1</span><div><strong>Ingest</strong><p>Pull league state from ESPN and Sleeper.</p></div></div>
-          <div class="pipeline-step"><span class="step-num">2</span><div><strong>Draft</strong><p>Generate a structured weekly recap.</p></div></div>
-          <div class="pipeline-step"><span class="step-num">3</span><div><strong>Fact-check</strong><p>Validate claims against nflverse data.</p></div></div>
-          <div class="pipeline-step"><span class="step-num">4</span><div><strong>Publish</strong><p>Deliver a commissioner-ready recap.</p></div></div>
-        </div>
-        <div class="stack-row">
-          <span class="chip">Next.js 15</span>
-          <span class="chip">TypeScript</span>
-          <span class="chip">Supabase / pgvector</span>
-          <span class="chip">Clerk</span>
-          <span class="chip">Inngest</span>
-        </div>
-      </div>
-      <ul>
-        <li>Four-step AI recap pipeline with nflverse fact-checking.</li>
-        <li>ESPN and Sleeper integration for league context.</li>
-        <li>195 test files covering product and pipeline behavior.</li>
-        <li>Auth, background jobs, and vector search supporting commissioner workflows.</li>
-      </ul>
-    </div>
-  </dialog>
-
   <dialog class="case-dialog" id="dialog-suns" aria-labelledby="suns-title">
     <div class="dialog-head">
       <div>
-        <p class="card-kicker">May 2025 – Dec 2026</p>
-        <h2 id="suns-title">Phoenix Suns — Customer Analytics &amp; Automation</h2>
+        <p class="case-meta">Phoenix Suns · May 2025 – Dec 2026</p>
+        <h2 id="suns-title">Customer Analytics &amp; Automation</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
     </div>
     <div class="dialog-body">
-      <p>Sanitized highlights from customer analytics work. Internal figures and proprietary dashboards stay off this page.</p>
+      <p>Sanitized notes from customer analytics work. Internal figures and proprietary dashboards stay off this page.</p>
       <ul>
         <li>Built Tableau executive dashboards for customer and business stakeholders.</li>
         <li>Modeled reporting datasets in SQL so recurring views stayed consistent.</li>
@@ -221,21 +169,14 @@
         <li>Supported the Dynamics 365 to Salesforce migration with data mapping and reporting continuity.</li>
         <li>Used Python and APIs where a dashboard alone could not keep systems in sync.</li>
       </ul>
-      <div class="stack-row">
-        <span class="chip">Tableau</span>
-        <span class="chip">SQL</span>
-        <span class="chip">Python</span>
-        <span class="chip">APIs</span>
-        <span class="chip">Salesforce</span>
-        <span class="chip">Dynamics 365</span>
-      </div>
+      <p class="stack-line">Tableau · SQL · Python · APIs · Salesforce · Dynamics 365</p>
     </div>
   </dialog>
 
   <dialog class="case-dialog" id="dialog-ecn" aria-labelledby="ecn-title">
     <div class="dialog-head">
       <div>
-        <p class="card-kicker">Juggernaut.Case</p>
+        <p class="case-meta">Juggernaut.Case · VBA, SQL, Fishbowl</p>
         <h2 id="ecn-title">ECN–Fishbowl Part Number Automation</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
@@ -264,7 +205,7 @@
   <dialog class="case-dialog" id="dialog-qms" aria-labelledby="qms-title">
     <div class="dialog-head">
       <div>
-        <p class="card-kicker">Hubbell</p>
+        <p class="case-meta">Hubbell · VBA · 8D</p>
         <h2 id="qms-title">Hubbell Quality Management System (8D)</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
@@ -286,8 +227,8 @@
           <figcaption class="caption">Open vs. closed issues</figcaption>
         </figure>
         <figure>
-          <img src="/portfolio/img/QMS_3.webp" alt="Completed 8D form">
-          <figcaption class="caption">Completed 8D form</figcaption>
+          <img src="/portfolio/img/QMS_3.webp" alt="8D form">
+          <figcaption class="caption">8D form</figcaption>
         </figure>
         <figure>
           <img src="/portfolio/img/RTB_Graph.webp" alt="Return to build graph">
@@ -307,7 +248,7 @@
   <dialog class="case-dialog" id="dialog-citibike" aria-labelledby="bike-title">
     <div class="dialog-head">
       <div>
-        <p class="card-kicker">Tableau</p>
+        <p class="case-meta">Tableau · Nov 2024 – Jan 2025</p>
         <h2 id="bike-title">Citi Bike Ride Analysis</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
@@ -331,7 +272,7 @@
   <dialog class="case-dialog" id="dialog-nfl" aria-labelledby="nfl-title">
     <div class="dialog-head">
       <div>
-        <p class="card-kicker">ASU KEEP</p>
+        <p class="case-meta">ASU KEEP · thesis</p>
         <h2 id="nfl-title">NFL Concussion Research</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
@@ -351,7 +292,7 @@
   <dialog class="case-dialog" id="dialog-mrs" aria-labelledby="mrs-title">
     <div class="dialog-head">
       <div>
-        <p class="card-kicker">Machine learning</p>
+        <p class="case-meta">Flask · Spark · TMDB</p>
         <h2 id="mrs-title">Movie Recommendation System</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
@@ -372,7 +313,7 @@
   <dialog class="case-dialog" id="dialog-bitcoin" aria-labelledby="btc-title">
     <div class="dialog-head">
       <div>
-        <p class="card-kicker">ETL &amp; visualization</p>
+        <p class="case-meta">Python · Plotly · market data</p>
         <h2 id="btc-title">Bitcoin Analysis</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
@@ -399,7 +340,7 @@
   <dialog class="case-dialog" id="dialog-quakes" aria-labelledby="quake-title">
     <div class="dialog-head">
       <div>
-        <p class="card-kicker">Geospatial</p>
+        <p class="case-meta">Leaflet · USGS API</p>
         <h2 id="quake-title">Earthquake Data Visualization</h2>
       </div>
       <button class="dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
