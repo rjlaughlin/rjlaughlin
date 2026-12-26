@@ -98,7 +98,6 @@
   });
 
   const hashMap = {
-    "#suns": "dialog-suns",
     "#ff-commissioner": "dialog-ff",
     "#mrs": "dialog-mrs",
     "#ecn": "dialog-ecn",
